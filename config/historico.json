@@ -1,0 +1,790 @@
+{
+  "updatedAt": "2026-11-30",
+  "updateLabel": "Fim da temporada de Novembro de 2026",
+  "summary": {
+    "totalEditions": 73,
+    "g4Records": 256
+  },
+  "players": [
+    {
+      "name": "AGGELOS®️ (EMP)",
+      "p1": 1,
+      "p2": 0,
+      "p3": 0,
+      "p4": 0,
+      "total": 1,
+      "comps": {
+        "ranking": "🏆 Abr/2026",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "A$ (BRA)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 1,
+      "p4": 0,
+      "total": 1,
+      "comps": {
+        "ranking": "3º (Mar/2025)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "AND_MUNIZ (T4F)",
+      "p1": 0,
+      "p2": 3,
+      "p3": 2,
+      "p4": 0,
+      "total": 5,
+      "comps": {
+        "ranking": "3º (Dez/2025)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "2º (Jan/2026)\n2º (Abr/2026)\n2º (Ago/2026)\n3º (Mar/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "[$N] BIILOKO (BRA)",
+      "p1": 2,
+      "p2": 3,
+      "p3": 2,
+      "p4": 4,
+      "total": 11,
+      "comps": {
+        "ranking": "2º (Mai/2026)\n3º (Set/2026)\n4º (Jun/2026)\n4º (Jul/2026)\n4º (Ago/2026)",
+        "super_campeao": "🏆 Jul/2026",
+        "super_copa": "2º (Ago/2026)\n3º (Set/2026)\n4º (Out/2026)",
+        "copa_estrelas": "🏆 Jul/2026\n2º (Mai/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "RS|BOSS PH™ (INF)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "p4": 1,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "4º (Jul/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "SL | CAIOX (SLF)",
+      "p1": 1,
+      "p2": 1,
+      "p3": 3,
+      "p4": 0,
+      "total": 5,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "🏆 Set/2026\n3º (Ago/2026)\n3º (Out/2026)\n3º (Nov/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "2º (Nov/2026)"
+      }
+    },
+    {
+      "name": "D∆NILO ✨ (BRA)",
+      "p1": 2,
+      "p2": 0,
+      "p3": 3,
+      "p4": 3,
+      "total": 8,
+      "comps": {
+        "ranking": "3º (Jan/2025)\n4º (Jun/2025)\n4º (Jul/2025)\n4º (Ago/2025)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "🏆 Abr/2026\n3º (Dez/2025)\n3º (Jan/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "🏆 Nov/2026"
+      }
+    },
+    {
+      "name": "ELTHON (SLF)",
+      "p1": 1,
+      "p2": 3,
+      "p3": 5,
+      "p4": 7,
+      "total": 16,
+      "comps": {
+        "ranking": "🏆 Jan/2025\n2º (Dez/2024)\n2º (Jun/2025)\n3º (Abr/2024)\n3º (Mai/2025)\n4º (Dez/2023)\n4º (Jan/2024)\n4º (Set/2024)\n4º (Nov/2024)\n4º (Dez/2025)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "2º (Dez/2025)\n3º (Nov/2025)\n4º (Set/2025)\n4º (Fev/2026)",
+        "copa_aspirantes": "3º (Out/2026)\n3º (Nov/2026)",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "FLOKI (M.L)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "p4": 1,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "4º (Nov/2026)"
+      }
+    },
+    {
+      "name": "GEEZI (EMP)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 1,
+      "p4": 0,
+      "total": 1,
+      "comps": {
+        "ranking": "3º (Ago/2026)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "J O N A S (INF)",
+      "p1": 1,
+      "p2": 0,
+      "p3": 0,
+      "p4": 2,
+      "total": 3,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "🏆 Ago/2026\n4º (Out/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "4º (Nov/2026)"
+      }
+    },
+    {
+      "name": "BRZ KIFFEW (BRA)",
+      "p1": 1,
+      "p2": 0,
+      "p3": 2,
+      "p4": 1,
+      "total": 4,
+      "comps": {
+        "ranking": "3º (Fev/2026)\n3º (Mar/2026)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "🏆 Fev/2026\n4º (Nov/2025)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "KIKIN (AF)",
+      "p1": 3,
+      "p2": 2,
+      "p3": 1,
+      "p4": 0,
+      "total": 6,
+      "comps": {
+        "ranking": "🏆 Abr/2024\n🏆 Mai/2024\n🏆 Jun/2024\n2º (Fev/2024)\n2º (Jul/2024)\n3º (Set/2024)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "KL∆UCK (BRA)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 6,
+      "p4": 6,
+      "total": 12,
+      "comps": {
+        "ranking": "3º (Ago/2024)\n3º (Nov/2024)\n3º (Abr/2025)\n3º (Jun/2025)\n4º (Jan/2025)\n4º (Out/2025)\n4º (Jan/2026)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "3º (Out/2025)\n3º (Jun/2026)\n4º (Dez/2025)\n4º (Jan/2026)\n4º (Ago/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "KLEBER (BRA)",
+      "p1": 0,
+      "p2": 1,
+      "p3": 0,
+      "p4": 0,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "2º (Nov/2026)"
+      }
+    },
+    {
+      "name": "LEGOSHI ON (B4F)",
+      "p1": 1,
+      "p2": 1,
+      "p3": 1,
+      "p4": 0,
+      "total": 3,
+      "comps": {
+        "ranking": "🏆 Mar/2024\n2º (Dez/2023)\n3º (Jan/2024)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "LEO™🍁 (SEL)",
+      "p1": 4,
+      "p2": 0,
+      "p3": 0,
+      "p4": 1,
+      "total": 5,
+      "comps": {
+        "ranking": "4º (Mai/2026)",
+        "super_campeao": "🏆 Mai/2026",
+        "super_copa": "—",
+        "copa_estrelas": "🏆 Mai/2026\n🏆 Nov/2026",
+        "copa_aspirantes": "🏆 Out/2026",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "MATHEUS (BRA)",
+      "p1": 1,
+      "p2": 0,
+      "p3": 0,
+      "p4": 0,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "🏆 Nov/2026"
+      }
+    },
+    {
+      "name": "MISTICO (BRA)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "p4": 1,
+      "total": 1,
+      "comps": {
+        "ranking": "4º (Mai/2024)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "爪ⲦꝚ🔥 (BRA)",
+      "p1": 0,
+      "p2": 5,
+      "p3": 3,
+      "p4": 4,
+      "total": 12,
+      "comps": {
+        "ranking": "2º (Nov/2024)\n2º (Jan/2025)\n2º (Fev/2025)\n2º (Out/2025)\n3º (Nov/2025)\n3º (Jul/2026)\n4º (Set/2026)\n4º (Nov/2026)",
+        "super_campeao": "—",
+        "super_copa": "2º (Out/2026)\n4º (Ago/2026)\n4º (Set/2026)",
+        "copa_estrelas": "3º (Jul/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "MUSASHI (BRA)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "p4": 1,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "4º (Nov/2026)",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "MUTTLEY (BRA)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 1,
+      "p4": 0,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "3º (Nov/2026)"
+      }
+    },
+    {
+      "name": "NO STRESS (BRA)",
+      "p1": 0,
+      "p2": 1,
+      "p3": 0,
+      "p4": 0,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "2º (Nov/2025)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "OYASUMI (INF)",
+      "p1": 5,
+      "p2": 7,
+      "p3": 2,
+      "p4": 2,
+      "total": 16,
+      "comps": {
+        "ranking": "🏆 Out/2026\n2º (Jun/2026)\n2º (Jul/2026)\n2º (Ago/2026)\n2º (Set/2026)\n2º (Nov/2026)",
+        "super_campeao": "🏆 Mar/2026\n🏆 Jun/2026",
+        "super_copa": "2º (Set/2026)\n2º (Nov/2026)\n3º (Ago/2026)\n3º (Out/2026)",
+        "copa_estrelas": "🏆 Mar/2026\n🏆 Jun/2026\n4º (Abr/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "4º (Nov/2026)"
+      }
+    },
+    {
+      "name": "PAI TA ON (BRA)",
+      "p1": 2,
+      "p2": 2,
+      "p3": 4,
+      "p4": 4,
+      "total": 12,
+      "comps": {
+        "ranking": "🏆 Mar/2025\n3º (Fev/2025)\n3º (Jul/2025)\n3º (Ago/2025)\n3º (Out/2025)\n4º (Dez/2024)\n4º (Fev/2026)\n4º (Mar/2026)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "🏆 Set/2025\n2º (Fev/2026)\n2º (Nov/2026)\n4º (Jun/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "P∆NT€R∆™ (INF)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 1,
+      "p4": 0,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "3º (Nov/2026)"
+      }
+    },
+    {
+      "name": "PAPADOPOLUS (M.L)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "p4": 1,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "4º (Out/2026)",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "PEDRO ✟ (AF)",
+      "p1": 2,
+      "p2": 2,
+      "p3": 0,
+      "p4": 1,
+      "total": 5,
+      "comps": {
+        "ranking": "2º (Nov/2025)\n4º (Set/2025)",
+        "super_campeao": "🏆 Nov/2025",
+        "super_copa": "—",
+        "copa_estrelas": "🏆 Nov/2025\n2º (Out/2025)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "💥🆁🅲💥(BRA)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "p4": 1,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "4º (Nov/2026)"
+      }
+    },
+    {
+      "name": "RAFINHA=) (T4F)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 1,
+      "p4": 1,
+      "total": 2,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "3º (Fev/2026)\n4º (Nov/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "RAPOSO HCR2 (INF)",
+      "p1": 4,
+      "p2": 5,
+      "p3": 4,
+      "p4": 2,
+      "total": 15,
+      "comps": {
+        "ranking": "2º (Dez/2025)\n2º (Jan/2026)\n2º (Fev/2026)\n2º (Mar/2026)\n3º (Mai/2026)\n3º (Jun/2026)\n3º (Out/2026)\n4º (Abr/2026)",
+        "super_campeao": "🏆 Dez/2025\n🏆 Out/2026",
+        "super_copa": "—",
+        "copa_estrelas": "🏆 Dez/2025\n🏆 Out/2026\n2º (Jun/2026)\n3º (Mai/2026)\n4º (Set/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "😡 R I C C K ®️ (AF)",
+      "p1": 6,
+      "p2": 7,
+      "p3": 8,
+      "p4": 1,
+      "total": 22,
+      "comps": {
+        "ranking": "🏆 Dez/2023\n🏆 Jul/2024\n🏆 Abr/2025\n2º (Jan/2024)\n2º (Ago/2024)\n2º (Mai/2025)\n2º (Jul/2025)\n2º (Ago/2025)\n3º (Fev/2024)\n3º (Mar/2024)\n3º (Dez/2024)\n3º (Set/2025)\n3º (Jan/2026)\n3º (Abr/2026)\n4º (Mar/2025)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "🏆 Out/2025\n🏆 Jan/2026\n2º (Set/2025)\n2º (Mar/2026)\n3º (Abr/2026)",
+        "copa_aspirantes": "🏆 Nov/2026",
+        "grand_prix": "3º (Nov/2026)"
+      }
+    },
+    {
+      "name": "ROCKER 🤘(M.L)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "p4": 2,
+      "total": 2,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "4º (Mar/2026)\n4º (Mai/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "RÓSSI (INF)",
+      "p1": 2,
+      "p2": 1,
+      "p3": 0,
+      "p4": 0,
+      "total": 3,
+      "comps": {
+        "ranking": "🏆 Out/2024\n🏆 Mai/2025\n2º (Set/2024)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "🦅SN1PER (BRA)",
+      "p1": 0,
+      "p2": 1,
+      "p3": 0,
+      "p4": 0,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "2º (Nov/2026)",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "RS | STORM (BRA)",
+      "p1": 0,
+      "p2": 1,
+      "p3": 0,
+      "p4": 0,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "2º (Out/2026)",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "S△RTH®️ (T4F)",
+      "p1": 0,
+      "p2": 1,
+      "p3": 1,
+      "p4": 1,
+      "total": 3,
+      "comps": {
+        "ranking": "4º (Out/2026)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "2º (Out/2026)\n3º (Set/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "SHADOWNINJA (B4F)",
+      "p1": 1,
+      "p2": 4,
+      "p3": 1,
+      "p4": 3,
+      "total": 9,
+      "comps": {
+        "ranking": "🏆 Ago/2024\n2º (Out/2024)\n2º (Mar/2025)\n2º (Abr/2025)\n2º (Set/2025)\n3º (Mai/2024)\n4º (Jul/2024)\n4º (Nov/2025)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "4º (Out/2025)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "uFROSTX (SEL)",
+      "p1": 0,
+      "p2": 1,
+      "p3": 0,
+      "p4": 0,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "2º (Set/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "🔰 √π∆🔰®️ (BRA)",
+      "p1": 0,
+      "p2": 1,
+      "p3": 0,
+      "p4": 0,
+      "total": 1,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "2º (Nov/2026)"
+      }
+    },
+    {
+      "name": "√INI (BRA)",
+      "p1": 33,
+      "p2": 4,
+      "p3": 3,
+      "p4": 4,
+      "total": 44,
+      "comps": {
+        "ranking": "🏆 Jan/2024\n🏆 Set/2024\n🏆 Nov/2024\n🏆 Dez/2024\n🏆 Fev/2025\n🏆 Jun/2025\n🏆 Jul/2025\n🏆 Ago/2025\n🏆 Set/2025\n🏆 Out/2025\n🏆 Nov/2025\n🏆 Dez/2025\n🏆 Jan/2026\n🏆 Fev/2026\n🏆 Mar/2026\n🏆 Mai/2026\n🏆 Jun/2026\n🏆 Jul/2026\n🏆 Ago/2026\n🏆 Set/2026\n🏆 Nov/2026\n2º (Mai/2024)\n2º (Abr/2026)\n2º (Out/2026)\n3º (Dez/2023)\n3º (Jun/2024)\n3º (Out/2024)\n4º (Fev/2024)\n4º (Mar/2024)\n4º (Abr/2024)\n4º (Abr/2025)",
+        "super_campeao": "🏆 Set/2025\n🏆 Out/2025\n🏆 Jan/2026\n🏆 Fev/2026\n🏆 Abr/2026\n🏆 Ago/2026\n🏆 Set/2026\n🏆 Nov/2026",
+        "super_copa": "🏆 Ago/2026\n🏆 Set/2026\n🏆 Out/2026\n🏆 Nov/2026",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "2º (Nov/2026)"
+      }
+    },
+    {
+      "name": "VITTORIOGPYT (BRA)",
+      "p1": 0,
+      "p2": 2,
+      "p3": 0,
+      "p4": 1,
+      "total": 3,
+      "comps": {
+        "ranking": "2º (Jun/2024)\n4º (Out/2024)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "2º (Jul/2026)",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "🆆🆁🅵🇧🇷 (BRA)",
+      "p1": 0,
+      "p2": 0,
+      "p3": 1,
+      "p4": 1,
+      "total": 2,
+      "comps": {
+        "ranking": "4º (Mai/2025)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "3º (Nov/2026)"
+      }
+    },
+    {
+      "name": "YETOX311 (M.L)",
+      "p1": 1,
+      "p2": 0,
+      "p3": 1,
+      "p4": 0,
+      "total": 2,
+      "comps": {
+        "ranking": "3º (Nov/2026)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "🏆 Nov/2026"
+      }
+    },
+    {
+      "name": "YSMARTS (BRA)",
+      "p1": 1,
+      "p2": 2,
+      "p3": 1,
+      "p4": 2,
+      "total": 6,
+      "comps": {
+        "ranking": "🏆 Fev/2024\n2º (Mar/2024)\n2º (Abr/2024)\n3º (Jul/2024)\n4º (Jun/2024)\n4º (Ago/2024)",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "—",
+        "copa_aspirantes": "—",
+        "grand_prix": "—"
+      }
+    },
+    {
+      "name": "ZOIDE (RBR)",
+      "p1": 1,
+      "p2": 0,
+      "p3": 1,
+      "p4": 0,
+      "total": 2,
+      "comps": {
+        "ranking": "—",
+        "super_campeao": "—",
+        "super_copa": "—",
+        "copa_estrelas": "3º (Set/2025)",
+        "copa_aspirantes": "—",
+        "grand_prix": "🏆 Nov/2026"
+      }
+    }
+  ],
+  "competitions": [
+    {
+      "key": "ranking",
+      "label": "Ranking da Seleção",
+      "editions": "36 edições",
+      "rule": "1º ao 4º",
+      "titleColor": "text-emerald-400"
+    },
+    {
+      "key": "super_campeao",
+      "label": "Super Campeão das Estrelas",
+      "editions": "15 edições",
+      "rule": "Apenas Campeão",
+      "titleColor": "text-cyan-400"
+    },
+    {
+      "key": "super_copa",
+      "label": "Super Copa das Estrelas",
+      "editions": "4 edições",
+      "rule": "1º ao 4º",
+      "titleColor": "text-blue-400"
+    },
+    {
+      "key": "copa_estrelas",
+      "label": "Copa das Estrelas",
+      "editions": "15 edições",
+      "rule": "1º ao 4º",
+      "titleColor": "text-amber-600"
+    },
+    {
+      "key": "copa_aspirantes",
+      "label": "Copa Aspirantes das Estrelas",
+      "editions": "2 edições",
+      "rule": "1º ao 4º",
+      "titleColor": "text-purple-400"
+    },
+    {
+      "key": "grand_prix",
+      "label": "Grand Prix da Seleção",
+      "editions": "1 edição",
+      "rule": "1º ao 4º",
+      "titleColor": "text-teal-400"
+    }
+  ]
+}
