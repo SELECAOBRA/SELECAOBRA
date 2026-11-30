@@ -35,20 +35,15 @@
       }
     }
   </script>
-  <link rel="stylesheet" href="historico.css?v=2">
+  <link rel="stylesheet" href="historico.css?v=3">
 </head>
 <body class="bg-navy-950 text-slate-100 font-sans antialiased min-h-screen selection:bg-gold-500/30 selection:text-gold-300">
 <header class="site-hero">
   <div class="site-hero__inner">
-    <div class="site-brand">
-      <img class="site-brand__logo" src="images/logo.png" alt="Seleção BR">
-      <div>
-        <p class="site-brand__eyebrow">HISTÓRICO DE PÓDIOS</p>
-        <h1 class="site-brand__title">Histórico</h1>
-      </div>
-    </div>
+    <div class="site-brand"><img class="site-brand__logo" src="images/logo.png" alt="Seleção BR"><div><p class="site-brand__eyebrow">HISTÓRICO DE CAMPEÕES</p><h1 class="site-brand__title">Histórico</h1></div></div>
     <nav class="site-nav" aria-label="Navegação principal">
-      <a class="site-nav__button" href="index.html">Batalha</a>
+      <a class="site-nav__button" href="index.html">Início</a>
+      <a class="site-nav__button" href="batalha.html">Batalha</a>
       <a class="site-nav__button" href="grandprix.html">Grand Prix</a>
       <a class="site-nav__button site-nav__button--active" href="historico.html" aria-current="page">Histórico</a>
     </nav>
@@ -75,7 +70,7 @@
             PAINEL DE HISTÓRICO DE TÍTULOS E PÓDIOS <span class="text-gold-400">SELEÇÃO BRA</span>
           </h1>
           <p class="text-slate-400 text-xs sm:text-sm mt-1.5 font-medium">
-            Última Atualização: <span class="text-slate-200 font-semibold" id="historicoUpdateLabel">Fim da temporada de Novembro de 2026</span></span>
+            Última Atualização: <span class="text-slate-200 font-semibold">Fim da temporada de Novembro de 2026</span>
             <span class="mx-2 text-slate-600">•</span>
             <span class="text-gold-400 font-semibold">🏆 = Campeão (1º Lugar)</span>
             <span class="mx-2 text-slate-600">•</span>
@@ -87,11 +82,11 @@
         <div class="flex flex-wrap sm:flex-nowrap items-center gap-3 shrink-0">
           <div class="flex-1 sm:flex-initial rounded-xl bg-navy-950/80 border border-gold-500/30 px-4 py-3 text-center min-w-[135px]">
             <div class="text-[11px] font-semibold uppercase tracking-wider text-gold-400/90">Total de Edições</div>
-            <div class="text-2xl font-black text-white mt-0.5"><span id="historicoTotalEditions">73</span> <span class="text-xs font-medium text-slate-400">edições</span></div>
+            <div class="text-2xl font-black text-white mt-0.5">73 <span class="text-xs font-medium text-slate-400">edições</span></div>
           </div>
           <div class="flex-1 sm:flex-initial rounded-xl bg-navy-950/80 border border-slate-700/70 px-4 py-3 text-center min-w-[145px]">
             <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Registros G4</div>
-            <div class="text-2xl font-black text-slate-100 mt-0.5"><span id="historicoG4Records">256</span> <span class="text-xs font-medium text-slate-400">pódios</span></div>
+            <div class="text-2xl font-black text-slate-100 mt-0.5">256 <span class="text-xs font-medium text-slate-400">pódios</span></div>
           </div>
         </div>
       </div>
