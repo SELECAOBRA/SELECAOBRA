@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-03",
   "teams": [
-    { "name": "Neve", "score": 151 }
+    { "name": "Neve", "score": 151 },
     { "name": "Vento", "score": 140 },
     { "name": "Cascalho", "score": 130 },
     { "name": "Lama", "score": 126 },
@@ -10,6 +10,6 @@
     { "name": "Água", "score": 118 },
     { "name": "Rocha", "score": 114 },
     { "name": "Asfalto", "score": 113 },
-    { "name": "Fogo", "score": 85 },
+    { "name": "Fogo", "score": 85 }
   ]
 }
