@@ -5,8 +5,8 @@
   "scoreMax": 15000,
   "events": [
     {
-      "id": "Polar Pursuit - 27-12-04",
-      "label": "27/12/04",
+      "id": "Polar Pursuit - 04-12-26",
+      "label": "04/12/26",
       "name": "Polar Pursuit",
       "tracks": [
         {"id":"track-1","name":"Pista 1","type":"time","unit":"s","a":19.20474, "b":-1344.33149, "c":24525.80108},
