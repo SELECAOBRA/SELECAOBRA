@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-03",
   "teams": [
-    { "name": "Vento", "score": 1765 },
-    { "name": "Areia", "score": 1637 },
-    { "name": "Água", "score": 1605 },
-    { "name": "Neve", "score": 1602 },
-    { "name": "Fogo", "score": 1529 },
-    { "name": "Pista", "score": 1519 },
-    { "name": "Lama", "score": 1354 },
-    { "name": "Cascalho", "score": 1243 },
-    { "name": "Asfalto", "score": 1204 },
-    { "name": "Rocha", "score": 1182 }
+    { "name": "Neve", "score": 151 }
+    { "name": "Vento", "score": 140 },
+    { "name": "Cascalho", "score": 130 },
+    { "name": "Lama", "score": 126 },
+    { "name": "Pista", "score": 124 },
+    { "name": "Areia", "score": 119 },
+    { "name": "Água", "score": 118 },
+    { "name": "Rocha", "score": 114 },
+    { "name": "Asfalto", "score": 113 },
+    { "name": "Fogo", "score": 85 },
   ]
 }
