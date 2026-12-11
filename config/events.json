@@ -5,6 +5,17 @@
   "scoreMax": 15000,
   "events": [
     {
+      "id": "Jolly Jumps - 11-12-26",
+      "label": "11/12/26",
+      "name": "Jolly Jumps",
+      "tracks": [
+        {"id":"track-1","name":"Pista 1","type":"time","unit":"s","a":10.22605, "b":-858.98778, "c":19038.74343},
+        {"id":"track-2","name":"Pista 2","type":"distance","unit":"m","a":0.02108, "b":0.00000, "c":1000.00000},
+        {"id":"track-3","name":"Pista 3","type":"time","unit":"s","a":14.56864, "b":-1311.17771, "c":30501.49846},
+        {"id":"track-4","name":"Pista 4","type":"distance","unit":"m","a":0.01829, "b":0.00000, "c":1000.00000}
+      ]
+    },
+     {
       "id": "Polar Pursuit - 04-12-26",
       "label": "04/12/26",
       "name": "Polar Pursuit",
@@ -13,17 +24,6 @@
         {"id":"track-2","name":"Pista 2","type":"time","unit":"s","a":9.20465, "b":-828.41847, "c":19639.41566},
         {"id":"track-3","name":"Pista 3","type":"time","unit":"s","a":3.76258, "b":-564.38667, "c":22164.50011},
         {"id":"track-4","name":"Pista 4","type":"distance","unit":"m","a":0.01014, "b":0.00000, "c":1000.00000}
-      ]
-    },
-     {
-      "id": "Beam There, Done That - 27-11-26",
-      "label": "27/11/26",
-      "name": "Beam There, Done That",
-      "tracks": [
-        {"id":"track-1","name":"Pista 1","type":"distance","unit":"m","a":0.01601, "b":0.00000, "c":1000.00000},
-        {"id":"track-2","name":"Pista 2","type":"time","unit":"s","a":6.33797, "b":-659.14864, "c":18137.86464},
-        {"id":"track-3","name":"Pista 3","type":"time","unit":"s","a":7.23105, "b":-795.41550, "c":22873.92638},
-        {"id":"track-4","name":"Pista 4","type":"time","unit":"s","a":10.80215, "b":-907.38049, "c":20054.99031}
       ]
     }
   ]
