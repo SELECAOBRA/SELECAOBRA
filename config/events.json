@@ -5,6 +5,17 @@
   "scoreMax": 15000,
   "events": [
     {
+      "id": "Wrapped & Revved - 18-12-26",
+      "label": "18/12/26",
+      "name": "Wrapped & Revved",
+      "tracks": [
+        {"id":"track-1","name":"Pista 1","type":"distance","unit":"m","a":0.08750, "b":0.00000, "c":1000.00000},
+        {"id":"track-2","name":"Pista 2","type":"time","unit":"s","a":7.93667, "b":-793.66692, "c":20841.67309},
+        {"id":"track-3","name":"Pista 3","type":"distance","unit":"m","a":0.03889, "b":0.00000, "c":1000.00000},
+        {"id":"track-4","name":"Pista 4","type":"time","unit":"s","a":6.33764, "b":-633.76372, "c":16844.09293}
+      ]
+    },
+     {
       "id": "Jolly Jumps - 11-12-26",
       "label": "11/12/26",
       "name": "Jolly Jumps",
@@ -13,17 +24,6 @@
         {"id":"track-2","name":"Pista 2","type":"distance","unit":"m","a":0.02108, "b":0.00000, "c":1000.00000},
         {"id":"track-3","name":"Pista 3","type":"time","unit":"s","a":14.56864, "b":-1311.17771, "c":30501.49846},
         {"id":"track-4","name":"Pista 4","type":"distance","unit":"m","a":0.01829, "b":0.00000, "c":1000.00000}
-      ]
-    },
-     {
-      "id": "Polar Pursuit - 04-12-26",
-      "label": "04/12/26",
-      "name": "Polar Pursuit",
-      "tracks": [
-        {"id":"track-1","name":"Pista 1","type":"time","unit":"s","a":19.20474, "b":-1344.33149, "c":24525.80108},
-        {"id":"track-2","name":"Pista 2","type":"time","unit":"s","a":9.20465, "b":-828.41847, "c":19639.41566},
-        {"id":"track-3","name":"Pista 3","type":"time","unit":"s","a":3.76258, "b":-564.38667, "c":22164.50011},
-        {"id":"track-4","name":"Pista 4","type":"distance","unit":"m","a":0.01014, "b":0.00000, "c":1000.00000}
       ]
     }
   ]
