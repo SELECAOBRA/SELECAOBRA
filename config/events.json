@@ -1,10 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-25",
   "scoreMin": 1000,
   "scoreMax": 15000,
   "events": [
     {
+      "id": "Smashmas - 25-12-26",
+      "label": "25/12/26",
+      "name": "Smashmas",
+      "tracks": [
+        {"id":"track-1","name":"Pista 1","type":"time","unit":"s","a":10.22652, "b":-961.29308, "c":23590.38742},
+        {"id":"track-2","name":"Pista 2","type":"time","unit":"s","a":12.85650, "b":-1079.94604, "c":23678.86689},
+        {"id":"track-3","name":"Pista 3","type":"time","unit":"s","a":8.32841, "b":-782.87039, "c":19397.45424},
+        {"id":"track-4","name":"Pista 4","type":"distance","unit":"m","a":0.01106, "b":0.00000, "c":1000.00000}
+      ]
+    },
+     {  
       "id": "Wrapped & Revved - 18-12-26",
       "label": "18/12/26",
       "name": "Wrapped & Revved",
@@ -13,17 +24,6 @@
         {"id":"track-2","name":"Pista 2","type":"time","unit":"s","a":7.93667, "b":-793.66692, "c":20841.67309},
         {"id":"track-3","name":"Pista 3","type":"distance","unit":"m","a":0.03889, "b":0.00000, "c":1000.00000},
         {"id":"track-4","name":"Pista 4","type":"time","unit":"s","a":6.33764, "b":-633.76372, "c":16844.09293}
-      ]
-    },
-     {
-      "id": "Jolly Jumps - 11-12-26",
-      "label": "11/12/26",
-      "name": "Jolly Jumps",
-      "tracks": [
-        {"id":"track-1","name":"Pista 1","type":"time","unit":"s","a":10.22605, "b":-858.98778, "c":19038.74343},
-        {"id":"track-2","name":"Pista 2","type":"distance","unit":"m","a":0.02108, "b":0.00000, "c":1000.00000},
-        {"id":"track-3","name":"Pista 3","type":"time","unit":"s","a":14.56864, "b":-1311.17771, "c":30501.49846},
-        {"id":"track-4","name":"Pista 4","type":"distance","unit":"m","a":0.01829, "b":0.00000, "c":1000.00000}
       ]
     }
   ]
