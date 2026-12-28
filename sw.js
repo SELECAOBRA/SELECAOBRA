@@ -1,57 +1,37 @@
-const CACHE = 'hcr2-calculator-v8';
+/* Seleção BR: sempre priorizar a versão publicada no GitHub Pages.
+   Não armazena novos arquivos em cache. Remove caches antigos do site. */
+const CACHE_PREFIX = 'hcr2-calculator-';
 
-const OFFLINE_FILES = [
-  './images/logo.png'
-];
-
-self.addEventListener('install', event => {
+self.addEventListener('install', () => {
   self.skipWaiting();
-
-  event.waitUntil(
-    caches.open(CACHE)
-      .then(cache => cache.addAll(OFFLINE_FILES))
-  );
 });
 
-self.addEventListener('activate', event => {
-  event.waitUntil(
-    caches.keys()
-      .then(keys =>
-        Promise.all(
-          keys
-            .filter(key => key !== CACHE)
-            .map(key => caches.delete(key))
-        )
-      )
-      .then(() => self.clients.claim())
-  );
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter(key => key.startsWith(CACHE_PREFIX))
+      .map(key => caches.delete(key)));
+    await self.clients.claim();
+  })());
 });
 
-self.addEventListener('fetch', event => {
-  if (event.request.method !== 'GET') return;
+self.addEventListener('fetch', (event) => {
+  const request = event.request;
+  if (request.method !== 'GET') return;
 
-  const url = new URL(event.request.url);
+  const url = new URL(request.url);
+  // Não interferir em Google Docs Viewer, CDNs ou outros domínios.
+  if (url.origin !== self.location.origin) return;
 
-  // Estes arquivos devem SEMPRE ser buscados na internet.
-  const alwaysFresh =
-    url.pathname.endsWith('/') ||
-    url.pathname.endsWith('/index.html') ||
-    url.pathname.endsWith('/app.js') ||
-    url.pathname.endsWith('/style.css') ||
-    url.pathname.endsWith('/config/events.json') ||
-    url.pathname.endsWith('/images/evento-semanal.png');
-
-  if (alwaysFresh) {
-    event.respondWith(
-      fetch(event.request, { cache: 'no-store' })
-        .catch(() => caches.match(event.request))
-    );
-    return;
-  }
-
-  // Demais arquivos podem usar cache.
-  event.respondWith(
-    caches.match(event.request)
-      .then(cached => cached || fetch(event.request))
-  );
+  event.respondWith((async () => {
+    try {
+      // Bypassa o cache HTTP e o cache gerenciado pelo Service Worker.
+      return await fetch(request, { cache: 'no-store' });
+    } catch (error) {
+      // Sem conexão: usar cópia antiga somente se já existir.
+      const cached = await caches.match(request, { ignoreSearch: true });
+      if (cached) return cached;
+      throw error;
+    }
+  })());
 });
