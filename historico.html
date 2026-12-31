@@ -1,15 +1,14 @@
 <!DOCTYPE html>
-
-<html class="dark" lang="pt-BR">
+<html lang="pt-BR" class="dark">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Painel de Histórico de Títulos e Pódios — Seleção BRA</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HISTÓRICO INDIVIDUAL DOS JOGADORES DA SELEÇÃO BRA</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script>
     tailwind.config = {
       darkMode: 'class',
       theme: {
@@ -36,344 +35,1069 @@
       }
     }
   </script>
-<link href="historico.css?v=3" rel="stylesheet"/>
+  <style>
+    /* Custom subtle scrollbar for matrix table */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b1120;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #334155;
+    }
+  </style>
 </head>
 <body class="bg-navy-950 text-slate-100 font-sans antialiased min-h-screen selection:bg-gold-500/30 selection:text-gold-300">
-<header class="site-hero">
-<div class="site-hero__inner">
-<div class="site-brand"><img alt="Seleção BR" class="site-brand__logo" src="images/logo.png"/><div><p class="site-brand__eyebrow">HISTÓRICO DE CAMPEÕES</p><h1 class="site-brand__title">Histórico</h1></div></div>
-<nav aria-label="Navegação principal" class="site-nav">
-<a class="site-nav__button" href="index.html">Início</a>
-<a class="site-nav__button" href="batalha.html">Batalha</a><a class="site-nav__button" href="planilhasselecao.html">Planilhas</a>
-<a class="site-nav__button" href="grandprix.html">Grand Prix</a>
-<a aria-current="page" class="site-nav__button site-nav__button--active" href="historico.html">Histórico</a>
-</nav>
-</div>
-</header>
-<!-- Main Wrapper -->
-<div class="max-w-[1600px] mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-8">
-<!-- Header Section -->
-<header class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-navy-900 via-navy-850 to-navy-900 border border-slate-800/80 p-5 sm:p-7 mb-6 shadow-2xl">
-<!-- Subtle decorative glow -->
-<div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gold-500/10 blur-3xl"></div>
-<div class="pointer-events-none absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-emerald-500/10 blur-3xl"></div>
-<div class="relative flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
-<div>
-<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/10 border border-gold-500/25 text-gold-400 text-xs font-semibold tracking-wider uppercase mb-3">
-<span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+
+  <!-- Main Wrapper -->
+  <div class="max-w-[1600px] mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- Header Section -->
+    <header class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-navy-900 via-navy-850 to-navy-900 border border-slate-800/80 p-5 sm:p-7 mb-6 shadow-2xl">
+      <!-- Subtle decorative glow -->
+      <div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gold-500/10 blur-3xl"></div>
+      <div class="pointer-events-none absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-emerald-500/10 blur-3xl"></div>
+
+      <div class="relative flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/10 border border-gold-500/25 text-gold-400 text-xs font-semibold tracking-wider uppercase mb-3">
+            <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
             Guia Oficial • Painel_Jogadores
           </div>
-<h1 class="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight text-white uppercase">
-            PAINEL DE HISTÓRICO DE TÍTULOS E PÓDIOS <span class="text-gold-400">SELEÇÃO BRA</span>
-</h1>
-<p class="text-slate-400 text-xs sm:text-sm mt-1.5 font-medium">
-            Última Atualização: <span class="text-slate-200 font-semibold">Fim da temporada de Novembro de 2026</span>
-<span class="mx-2 text-slate-600">•</span>
-<span class="text-gold-400 font-semibold">🏆 = Campeão (1º Lugar)</span>
-<span class="mx-2 text-slate-600">•</span>
-<span>Top 4 nas demais colocações</span>
-</p>
-</div>
-<!-- Global Summary Counters -->
-<div class="flex flex-wrap sm:flex-nowrap items-center gap-3 shrink-0">
-<div class="flex-1 sm:flex-initial rounded-xl bg-navy-950/80 border border-gold-500/30 px-4 py-3 text-center min-w-[135px]">
-<div class="text-[11px] font-semibold uppercase tracking-wider text-gold-400/90">Total de Edições</div>
-<div class="text-2xl font-black text-white mt-0.5">73 <span class="text-xs font-medium text-slate-400">edições</span></div>
-</div>
-<div class="flex-1 sm:flex-initial rounded-xl bg-navy-950/80 border border-slate-700/70 px-4 py-3 text-center min-w-[145px]">
-<div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Registros G4</div>
-<div class="text-2xl font-black text-slate-100 mt-0.5">256 <span class="text-xs font-medium text-slate-400">pódios</span></div>
-</div>
-</div>
-</div>
-<!-- 6 Championships Edition Counter Bar -->
-<div class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-6 pt-5 border-t border-slate-800/80">
-<button class="comp-stat-card group text-left rounded-xl bg-navy-950/70 hover:bg-navy-800/90 border border-slate-800 hover:border-emerald-400/50 p-3.5 transition-all" data-comp-card="ranking" onclick="quickFilterComp('ranking')" type="button">
-<div class="flex items-center justify-between gap-2">
-<span class="text-xs font-extrabold uppercase tracking-wide text-emerald-400 truncate">Ranking da Seleção</span>
-<span class="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 font-semibold shrink-0">Top 4</span>
-</div>
-<div class="mt-2 flex items-baseline gap-1.5">
-<span class="text-xl sm:text-2xl font-extrabold text-white">36</span>
-<span class="text-xs text-slate-400 font-medium">edições</span>
-</div>
-</button>
-<button class="comp-stat-card group text-left rounded-xl bg-navy-950/70 hover:bg-navy-800/90 border border-slate-800 hover:border-cyan-400/50 p-3.5 transition-all" data-comp-card="super_campeao" onclick="quickFilterComp('super_campeao')" type="button">
-<div class="flex items-center justify-between gap-2">
-<span class="text-xs font-extrabold uppercase tracking-wide text-cyan-400 truncate">Super Campeão das Estrelas</span>
-<span class="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 font-semibold shrink-0">Só 1º</span>
-</div>
-<div class="mt-2 flex items-baseline gap-1.5">
-<span class="text-xl sm:text-2xl font-extrabold text-white">15</span>
-<span class="text-xs text-slate-400 font-medium">edições</span>
-</div>
-</button>
-<button class="comp-stat-card group text-left rounded-xl bg-navy-950/70 hover:bg-navy-800/90 border border-slate-800 hover:border-blue-400/50 p-3.5 transition-all" data-comp-card="super_copa" onclick="quickFilterComp('super_copa')" type="button">
-<div class="flex items-center justify-between gap-2">
-<span class="text-xs font-extrabold uppercase tracking-wide text-blue-400 truncate">Super Copa das Estrelas</span>
-<span class="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 font-semibold shrink-0">Top 4</span>
-</div>
-<div class="mt-2 flex items-baseline gap-1.5">
-<span class="text-xl sm:text-2xl font-extrabold text-white">4</span>
-<span class="text-xs text-slate-400 font-medium">edições</span>
-</div>
-</button>
-<button class="comp-stat-card group text-left rounded-xl bg-navy-950/70 hover:bg-navy-800/90 border border-slate-800 hover:border-amber-600/50 p-3.5 transition-all" data-comp-card="copa_estrelas" onclick="quickFilterComp('copa_estrelas')" type="button">
-<div class="flex items-center justify-between gap-2">
-<span class="text-xs font-extrabold uppercase tracking-wide text-amber-600 truncate">Copa das Estrelas</span>
-<span class="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 font-semibold shrink-0">Top 4</span>
-</div>
-<div class="mt-2 flex items-baseline gap-1.5">
-<span class="text-xl sm:text-2xl font-extrabold text-white">15</span>
-<span class="text-xs text-slate-400 font-medium">edições</span>
-</div>
-</button>
-<button class="comp-stat-card group text-left rounded-xl bg-navy-950/70 hover:bg-navy-800/90 border border-slate-800 hover:border-purple-400/50 p-3.5 transition-all" data-comp-card="copa_aspirantes" onclick="quickFilterComp('copa_aspirantes')" type="button">
-<div class="flex items-center justify-between gap-2">
-<span class="text-xs font-extrabold uppercase tracking-wide text-purple-400 truncate">Copa Aspirantes das Estrelas</span>
-<span class="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 font-semibold shrink-0">Top 4</span>
-</div>
-<div class="mt-2 flex items-baseline gap-1.5">
-<span class="text-xl sm:text-2xl font-extrabold text-white">2</span>
-<span class="text-xs text-slate-400 font-medium">edições</span>
-</div>
-</button>
-<button class="comp-stat-card group text-left rounded-xl bg-navy-950/70 hover:bg-navy-800/90 border border-slate-800 hover:border-teal-400/50 p-3.5 transition-all" data-comp-card="grand_prix" onclick="quickFilterComp('grand_prix')" type="button">
-<div class="flex items-center justify-between gap-2">
-<span class="text-xs font-extrabold uppercase tracking-wide text-teal-400 truncate">Grand Prix da Seleção</span>
-<span class="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 font-semibold shrink-0">Top 4</span>
-</div>
-<div class="mt-2 flex items-baseline gap-1.5">
-<span class="text-xl sm:text-2xl font-extrabold text-white">1</span>
-<span class="text-xs text-slate-400 font-medium">edição</span>
-</div>
-</button>
-</div>
-</header>
-<!-- Interactive Controls Bar -->
-<section class="rounded-2xl bg-navy-900/90 border border-slate-800/80 p-4 mb-6 shadow-xl">
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-3 items-center">
-<!-- Real-time Search Input -->
-<div class="lg:col-span-4 relative">
-<label class="sr-only" for="searchInput">Buscar jogador ou clã/tag</label>
-<div class="pointer-events-none absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
-<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
-<path d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
-</div>
-<input class="w-full rounded-xl bg-navy-950 border border-slate-700/80 pl-10 pr-9 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition" id="searchInput" placeholder="Buscar jogador ou tag (ex: BRA, INF, AF, SLF, T4F)..." type="text"/>
-<button class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-white" id="clearSearchBtn" title="Limpar busca" type="button">
-<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
-<path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
-</button>
-</div>
-<!-- Championship Filter -->
-<div class="lg:col-span-3">
-<label class="sr-only" for="compFilter">Filtrar por campeonato</label>
-<select class="w-full rounded-xl bg-navy-950 border border-slate-700/80 px-3.5 py-2.5 text-sm font-semibold text-slate-100 focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition" id="compFilter">
-<option class="bg-navy-950 text-slate-100" value="all">🏆 Todos os Campeonatos (6)</option>
-<option class="bg-navy-950 text-emerald-400 font-semibold" value="ranking">Ranking da Seleção (36 ed.)</option>
-<option class="bg-navy-950 text-cyan-400 font-semibold" value="super_campeao">Super Campeão das Estrelas (15 ed.)</option>
-<option class="bg-navy-950 text-blue-400 font-semibold" value="super_copa">Super Copa das Estrelas (4 ed.)</option>
-<option class="bg-navy-950 text-amber-600 font-semibold" value="copa_estrelas">Copa das Estrelas (15 ed.)</option>
-<option class="bg-navy-950 text-purple-400 font-semibold" value="copa_aspirantes">Copa Aspirantes das Estrelas (2 ed.)</option>
-<option class="bg-navy-950 text-teal-400 font-semibold" value="grand_prix">Grand Prix da Seleção (1 ed.)</option>
-</select>
-</div>
-<!-- Sort Select -->
-<div class="lg:col-span-3">
-<label class="sr-only" for="sortSelect">Ordenar por</label>
-<select class="w-full rounded-xl bg-navy-950 border border-slate-700/80 px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition" id="sortSelect">
-<option value="default">Ordenar: Padrão (Alfabética da Planilha)</option>
-<option value="p1">Ordenar: Mais Títulos (🥇 1º Lugar)</option>
-<option value="total">Ordenar: Total de Pódios (G4)</option>
-<option value="p2">Ordenar: Mais Pratas (🥈 2º Lugar)</option>
-<option value="p3">Ordenar: Mais Bronzes (🥉 3º Lugar)</option>
-<option value="p4">Ordenar: Mais 4º Lugares (🏅 4º Lugar)</option>
-</select>
-</div>
-<!-- View Mode Switcher -->
-<div class="lg:col-span-2 flex items-center justify-end">
-<div class="inline-flex w-full rounded-xl bg-navy-950 p-1 border border-slate-800">
-<button class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold bg-gold-500 text-navy-950 shadow transition" id="viewTableBtn" type="button">
-<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24">
-<path d="M3 10h18M3 14h18M3 6h18M3 18h18" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
+          <h1 class="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight text-white uppercase">
+            HISTÓRICO INDIVIDUAL DOS JOGADORES DA <span class="text-gold-400">SELEÇÃO BRA</span>
+          </h1>
+          <p class="text-slate-400 text-xs sm:text-sm mt-1.5 font-medium">
+            Última Atualização: <span class="text-slate-200 font-semibold">Fim da temporada de Dezembro de 2026</span>
+            <span class="mx-2 text-slate-600">•</span>
+            <span class="text-gold-400 font-semibold">🏆 = Campeão (1º Lugar)</span>
+            <span class="mx-2 text-slate-600">•</span>
+            <span>Top 4 nas demais colocações</span>
+          </p>
+        </div>
+
+        <!-- Global Summary Counters -->
+        <div class="flex flex-wrap sm:flex-nowrap items-center gap-3 shrink-0">
+          <div class="flex-1 sm:flex-initial rounded-xl bg-navy-950/80 border border-slate-700/70 px-4 py-3 text-center min-w-[135px]">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Total de Edições</div>
+            <div class="text-2xl font-black text-white mt-0.5">79 <span class="text-xs font-medium text-slate-400">edições</span></div>
+          </div>
+          <div class="flex-1 sm:flex-initial rounded-xl bg-navy-950/80 border border-slate-700/70 px-4 py-3 text-center min-w-[145px]">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Registros G4</div>
+            <div class="text-2xl font-black text-slate-100 mt-0.5">289 <span class="text-xs font-medium text-slate-400">pódios</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Championships Edition Counter Bar -->
+      <div class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-6 pt-5 border-t border-slate-800/80">
+        <button type="button" onclick="quickFilterComp('ranking')" data-comp-card="ranking"
+          class="comp-stat-card group text-left rounded-xl bg-navy-950/70 hover:bg-navy-800/90 border border-slate-800 hover:border-emerald-400/50 p-3.5 transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wide text-emerald-400 truncate">Ranking da Seleção</span>
+            <span class="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 font-semibold shrink-0">Top 4</span>
+          </div>
+          <div class="mt-2 flex items-baseline gap-1.5">
+            <span class="text-xl sm:text-2xl font-extrabold text-white">37</span>
+            <span class="text-xs text-slate-400 font-medium">edições</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="quickFilterComp('super_campeao')" data-comp-card="super_campeao"
+          class="comp-stat-card group text-left rounded-xl bg-navy-950/70 hover:bg-navy-800/90 border border-slate-800 hover:border-cyan-400/50 p-3.5 transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wide text-cyan-400 truncate">Super Campeão das Estrelas</span>
+            <span class="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 font-semibold shrink-0">Só 1º</span>
+          </div>
+          <div class="mt-2 flex items-baseline gap-1.5">
+            <span class="text-xl sm:text-2xl font-extrabold text-white">16</span>
+            <span class="text-xs text-slate-400 font-medium">edições</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="quickFilterComp('super_copa')" data-comp-card="super_copa"
+          class="comp-stat-card group text-left rounded-xl bg-navy-950/70 hover:bg-navy-800/90 border border-slate-800 hover:border-blue-400/50 p-3.5 transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wide text-blue-400 truncate">Super Copa das Estrelas</span>
+            <span class="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 font-semibold shrink-0">Top 4</span>
+          </div>
+          <div class="mt-2 flex items-baseline gap-1.5">
+            <span class="text-xl sm:text-2xl font-extrabold text-white">5</span>
+            <span class="text-xs text-slate-400 font-medium">edições</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="quickFilterComp('copa_estrelas')" data-comp-card="copa_estrelas"
+          class="comp-stat-card group text-left rounded-xl bg-navy-950/70 hover:bg-navy-800/90 border border-slate-800 hover:border-amber-600/50 p-3.5 transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wide text-amber-600 truncate">Copa das Estrelas</span>
+            <span class="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 font-semibold shrink-0">Top 4</span>
+          </div>
+          <div class="mt-2 flex items-baseline gap-1.5">
+            <span class="text-xl sm:text-2xl font-extrabold text-white">16</span>
+            <span class="text-xs text-slate-400 font-medium">edições</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="quickFilterComp('copa_aspirantes')" data-comp-card="copa_aspirantes"
+          class="comp-stat-card group text-left rounded-xl bg-navy-950/70 hover:bg-navy-800/90 border border-slate-800 hover:border-purple-400/50 p-3.5 transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wide text-purple-400 truncate">Copa Aspirantes das Estrelas</span>
+            <span class="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 font-semibold shrink-0">Top 4</span>
+          </div>
+          <div class="mt-2 flex items-baseline gap-1.5">
+            <span class="text-xl sm:text-2xl font-extrabold text-white">3</span>
+            <span class="text-xs text-slate-400 font-medium">edições</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="quickFilterComp('grand_prix')" data-comp-card="grand_prix"
+          class="comp-stat-card group text-left rounded-xl bg-navy-950/70 hover:bg-navy-800/90 border border-slate-800 hover:border-teal-400/50 p-3.5 transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wide text-teal-400 truncate">Grand Prix da Seleção</span>
+            <span class="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 font-semibold shrink-0">Top 4</span>
+          </div>
+          <div class="mt-2 flex items-baseline gap-1.5">
+            <span class="text-xl sm:text-2xl font-extrabold text-white">2</span>
+            <span class="text-xs text-slate-400 font-medium">edições</span>
+          </div>
+        </button>
+      </div>
+    </header>
+
+    <!-- Interactive Controls Bar -->
+    <section class="rounded-2xl bg-navy-900/90 border border-slate-800/80 p-4 mb-6 shadow-xl">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-3 items-center">
+
+        <!-- Real-time Search Input -->
+        <div class="lg:col-span-4 relative">
+          <label for="searchInput" class="sr-only">Buscar jogador ou clã/tag</label>
+          <div class="pointer-events-none absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z"/>
+            </svg>
+          </div>
+          <input id="searchInput" type="text" placeholder="Buscar jogador ou tag (ex: BRA, INF, AF, SLF, T4F)..."
+            class="w-full rounded-xl bg-navy-950 border border-slate-700/80 pl-10 pr-9 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition">
+          <button id="clearSearchBtn" type="button" title="Limpar busca"
+            class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-white">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Championship Filter -->
+        <div class="lg:col-span-3">
+          <label for="compFilter" class="sr-only">Filtrar por campeonato</label>
+          <select id="compFilter"
+            class="w-full rounded-xl bg-navy-950 border border-slate-700/80 px-3.5 py-2.5 text-sm font-semibold text-slate-100 focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition">
+            <option value="all" class="bg-navy-950 text-slate-100">🏆 Todos os Campeonatos (6)</option>
+            <option value="ranking" class="bg-navy-950 text-emerald-400 font-semibold">Ranking da Seleção (37 ed.)</option>
+            <option value="super_campeao" class="bg-navy-950 text-cyan-400 font-semibold">Super Campeão das Estrelas (16 ed.)</option>
+            <option value="super_copa" class="bg-navy-950 text-blue-400 font-semibold">Super Copa das Estrelas (5 ed.)</option>
+            <option value="copa_estrelas" class="bg-navy-950 text-amber-600 font-semibold">Copa das Estrelas (16 ed.)</option>
+            <option value="copa_aspirantes" class="bg-navy-950 text-purple-400 font-semibold">Copa Aspirantes das Estrelas (3 ed.)</option>
+            <option value="grand_prix" class="bg-navy-950 text-teal-400 font-semibold">Grand Prix da Seleção (2 ed.)</option>
+          </select>
+        </div>
+
+        <!-- Sort Select -->
+        <div class="lg:col-span-3">
+          <label for="sortSelect" class="sr-only">Ordenar por</label>
+          <select id="sortSelect"
+            class="w-full rounded-xl bg-navy-950 border border-slate-700/80 px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition">
+            <option value="default">Ordenar: Padrão (Alfabética da Planilha)</option>
+            <option value="p1">Ordenar: Mais Títulos (🥇 1º Lugar)</option>
+            <option value="total">Ordenar: Total de Pódios (G4)</option>
+            <option value="p2">Ordenar: Mais Pratas (🥈 2º Lugar)</option>
+            <option value="p3">Ordenar: Mais Bronzes (🥉 3º Lugar)</option>
+            <option value="p4">Ordenar: Mais 4º Lugares (🏅 4º Lugar)</option>
+          </select>
+        </div>
+
+        <!-- View Mode Switcher -->
+        <div class="lg:col-span-2 flex items-center justify-end">
+          <div class="inline-flex w-full rounded-xl bg-navy-950 p-1 border border-slate-800">
+            <button id="viewTableBtn" type="button"
+              class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold bg-gold-500 text-navy-950 shadow transition">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M3 14h18M3 6h18M3 18h18"/>
+              </svg>
               Matriz
             </button>
-<button class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-400 hover:text-white transition" id="viewCardsBtn" type="button">
-<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24">
-<path d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
+            <button id="viewCardsBtn" type="button"
+              class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-400 hover:text-white transition">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+              </svg>
               Cards
             </button>
-</div>
-</div>
-</div>
-<!-- Secondary Row: Quick Filter Pills & Clan Tags & Result Count -->
-<div class="flex flex-wrap items-center justify-between gap-3 mt-3.5 pt-3.5 border-t border-slate-800/80">
-<div class="flex flex-wrap items-center gap-2">
-<!-- Champions vs All G4 toggle -->
-<div class="inline-flex rounded-xl bg-navy-950 p-1 border border-slate-800">
-<button class="rounded-lg px-3 py-1 text-xs font-semibold bg-slate-800 text-white transition" id="filterAllG4Btn" type="button">
-              Todos no G4 (46)
+          </div>
+        </div>
+      </div>
+
+      <!-- Secondary Row: Quick Filter Pills & Clan Tags & Result Count -->
+      <div class="flex flex-wrap items-center justify-between gap-3 mt-3.5 pt-3.5 border-t border-slate-800/80">
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Champions vs All G4 toggle -->
+          <div class="inline-flex rounded-xl bg-navy-950 p-1 border border-slate-800">
+            <button id="filterAllG4Btn" type="button"
+              class="rounded-lg px-3 py-1 text-xs font-semibold bg-slate-800 text-white transition">
+              Todos no G4 (55)
             </button>
-<button class="rounded-lg px-3 py-1 text-xs font-semibold text-slate-400 hover:text-gold-300 transition" id="filterChampionsBtn" type="button">
-              Apenas Campeões 🏆 (21)
+            <button id="filterChampionsBtn" type="button"
+              class="rounded-lg px-3 py-1 text-xs font-semibold text-slate-400 hover:text-gold-300 transition">
+              Apenas Campeões 🏆 (23)
             </button>
-</div>
-<span class="hidden sm:inline text-slate-700">|</span>
-<!-- Quick Tag Chips -->
-<div class="flex flex-wrap items-center gap-1.5" id="tagChipsContainer">
-<span class="text-[11px] font-semibold text-slate-500 mr-0.5">Clãs:</span>
-<button class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition" data-tag="BRA" type="button">BRA</button>
-<button class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition" data-tag="INF" type="button">INF</button>
-<button class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition" data-tag="AF" type="button">AF</button>
-<button class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition" data-tag="T4F" type="button">T4F</button>
-<button class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition" data-tag="M.L" type="button">M.L</button>
-<button class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition" data-tag="SLF" type="button">SLF</button>
-<button class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition" data-tag="B4F" type="button">B4F</button>
-<button class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition" data-tag="SEL" type="button">SEL</button>
-<button class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition" data-tag="EMP" type="button">EMP</button>
-<button class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition" data-tag="RBR" type="button">RBR</button>
-</div>
-</div>
-<div class="flex items-center gap-3 text-xs text-slate-400">
-<span id="resultsCount">Exibindo <strong class="text-white">46</strong> jogadores</span>
-<button class="hidden text-gold-400 hover:text-gold-300 font-semibold underline underline-offset-2" id="resetFiltersBtn" type="button">
+          </div>
+
+          <span class="hidden sm:inline text-slate-700">|</span>
+
+          <!-- Quick Tag Chips -->
+          <div class="flex flex-wrap items-center gap-1.5" id="tagChipsContainer">
+            <span class="text-[11px] font-semibold text-slate-500 mr-0.5">Clãs:</span>
+            <button type="button" data-tag="BRA" class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">BRA</button>
+            <button type="button" data-tag="INF" class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">INF</button>
+            <button type="button" data-tag="AF" class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">AF</button>
+            <button type="button" data-tag="T4F" class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">T4F</button>
+            <button type="button" data-tag="M.L" class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">M.L</button>
+            <button type="button" data-tag="SLF" class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">SLF</button>
+            <button type="button" data-tag="B4F" class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">B4F</button>
+            <button type="button" data-tag="SEL" class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">SEL</button>
+            <button type="button" data-tag="EMP" class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">EMP</button>
+            <button type="button" data-tag="RBR" class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">RBR</button>
+            <button type="button" data-tag="SN" class="tag-chip px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">SN</button>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 text-xs text-slate-400">
+          <span id="resultsCount">Exibindo <strong class="text-white">55</strong> jogadores</span>
+          <button id="resetFiltersBtn" type="button"
+            class="hidden text-gold-400 hover:text-gold-300 font-semibold underline underline-offset-2">
             Resetar filtros
           </button>
-</div>
-</div>
-</section>
-<!-- Matrix Table View -->
-<main class="rounded-2xl bg-navy-900 border border-slate-800/90 shadow-2xl overflow-hidden" id="tableViewSection">
-<div class="overflow-x-auto max-h-[74vh]">
-<table class="w-full border-collapse text-left text-xs sm:text-sm">
-<thead class="sticky top-0 z-20 bg-navy-950 border-b border-slate-700/80 shadow-md">
-<tr>
-<th class="sticky left-0 z-30 bg-navy-950 px-4 py-3.5 font-extrabold uppercase tracking-wider text-[11px] text-slate-300 min-w-[210px] border-r border-slate-800">
-<button class="flex items-center gap-1 hover:text-gold-400 transition" onclick="setSort('default')" type="button">
-<span>Jogador</span>
-<span class="text-gold-400" id="sortIcon-default">⇅</span>
-</button>
-</th>
-<th class="px-2.5 py-3.5 text-center font-extrabold uppercase tracking-wider text-[11px] text-gold-400 min-w-[66px] bg-gold-500/5">
-<button class="w-full flex flex-col items-center justify-center hover:text-gold-300 transition" onclick="setSort('p1')" title="Ordenar por 1º Lugar" type="button">
-<span>🥇 1º</span>
-<span class="text-[10px] opacity-60" id="sortIcon-p1">↕</span>
-</button>
-</th>
-<th class="px-2.5 py-3.5 text-center font-extrabold uppercase tracking-wider text-[11px] text-slate-300 min-w-[66px]">
-<button class="w-full flex flex-col items-center justify-center hover:text-white transition" onclick="setSort('p2')" title="Ordenar por 2º Lugar" type="button">
-<span>🥈 2º</span>
-<span class="text-[10px] opacity-60" id="sortIcon-p2">↕</span>
-</button>
-</th>
-<th class="px-2.5 py-3.5 text-center font-extrabold uppercase tracking-wider text-[11px] text-slate-300 min-w-[66px]">
-<button class="w-full flex flex-col items-center justify-center hover:text-white transition" onclick="setSort('p3')" title="Ordenar por 3º Lugar" type="button">
-<span>🥉 3º</span>
-<span class="text-[10px] opacity-60" id="sortIcon-p3">↕</span>
-</button>
-</th>
-<th class="px-2.5 py-3.5 text-center font-extrabold uppercase tracking-wider text-[11px] text-slate-400 min-w-[66px]">
-<button class="w-full flex flex-col items-center justify-center hover:text-slate-200 transition" onclick="setSort('p4')" title="Ordenar por 4º Lugar" type="button">
-<span>🏅 4º</span>
-<span class="text-[10px] opacity-60" id="sortIcon-p4">↕</span>
-</button>
-</th>
-<th class="px-3 py-3.5 text-center font-extrabold uppercase tracking-wider text-[11px] text-rose-400 min-w-[82px] border-r border-slate-800 bg-rose-500/10">
-<button class="w-full flex flex-col items-center justify-center hover:text-rose-300 transition" onclick="setSort('total')" title="Ordenar por Total de Pódios G4" type="button">
-<span>Total G4</span>
-<span class="text-[10px] opacity-60" id="sortIcon-total">↕</span>
-</button>
-</th>
-<th class="px-3.5 py-3 text-left font-bold text-[11px] text-slate-200 min-w-[175px] border-r border-slate-800/70" data-col="ranking">
-<div class="uppercase tracking-wider text-emerald-400 font-extrabold">Ranking da Seleção</div>
-<div class="text-[10px] font-medium text-slate-400 mt-0.5">36 edições • 1º ao 4º</div>
-</th>
-<th class="px-3.5 py-3 text-left font-bold text-[11px] text-slate-200 min-w-[175px] border-r border-slate-800/70" data-col="super_campeao">
-<div class="uppercase tracking-wider text-cyan-400 font-extrabold">Super Campeão das Estrelas</div>
-<div class="text-[10px] font-medium text-slate-400 mt-0.5">15 edições • Apenas Campeão</div>
-</th>
-<th class="px-3.5 py-3 text-left font-bold text-[11px] text-slate-200 min-w-[175px] border-r border-slate-800/70" data-col="super_copa">
-<div class="uppercase tracking-wider text-blue-400 font-extrabold">Super Copa das Estrelas</div>
-<div class="text-[10px] font-medium text-slate-400 mt-0.5">4 edições • 1º ao 4º</div>
-</th>
-<th class="px-3.5 py-3 text-left font-bold text-[11px] text-slate-200 min-w-[175px] border-r border-slate-800/70" data-col="copa_estrelas">
-<div class="uppercase tracking-wider text-amber-600 font-extrabold">Copa das Estrelas</div>
-<div class="text-[10px] font-medium text-slate-400 mt-0.5">15 edições • 1º ao 4º</div>
-</th>
-<th class="px-3.5 py-3 text-left font-bold text-[11px] text-slate-200 min-w-[175px] border-r border-slate-800/70" data-col="copa_aspirantes">
-<div class="uppercase tracking-wider text-purple-400 font-extrabold">Copa Aspirantes das Estrelas</div>
-<div class="text-[10px] font-medium text-slate-400 mt-0.5">2 edições • 1º ao 4º</div>
-</th>
-<th class="px-3.5 py-3 text-left font-bold text-[11px] text-slate-200 min-w-[170px]" data-col="grand_prix">
-<div class="uppercase tracking-wider text-teal-400 font-extrabold">Grand Prix da Seleção</div>
-<div class="text-[10px] font-medium text-slate-400 mt-0.5">1 edição • 1º ao 4º</div>
-</th>
-</tr>
-</thead>
-<tbody class="divide-y divide-slate-800/80" id="playersTableBody">
-<!-- Populated via JS -->
-</tbody>
-</table>
-</div>
-</main>
-<!-- Player Cards View -->
-<section class="hidden grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4" id="cardsViewSection">
-<!-- Populated via JS -->
-</section>
-<!-- Empty State -->
-<div class="hidden rounded-2xl bg-navy-900 border border-slate-800 p-12 text-center my-6" id="emptyState">
-<div class="text-4xl mb-3">🔍</div>
-<h3 class="text-lg font-bold text-white">Nenhum jogador encontrado</h3>
-<p class="text-sm text-slate-400 mt-1 max-w-md mx-auto">
+        </div>
+      </div>
+    </section>
+
+    <!-- Matrix Table View -->
+    <main id="tableViewSection" class="rounded-2xl bg-navy-900 border border-slate-800/90 shadow-2xl overflow-hidden">
+      <div class="overflow-x-auto max-h-[74vh]">
+        <table class="w-full border-collapse text-left text-xs sm:text-sm">
+          <thead class="sticky top-0 z-20 bg-navy-950 border-b border-slate-700/80 shadow-md">
+            <tr>
+              <th class="sticky left-0 z-30 bg-navy-950 px-4 py-3.5 font-extrabold uppercase tracking-wider text-[11px] text-slate-300 min-w-[210px] border-r border-slate-800">
+                <button type="button" onclick="setSort('default')" class="flex items-center gap-1 hover:text-gold-400 transition">
+                  <span>Jogador</span>
+                  <span id="sortIcon-default" class="text-gold-400">⇅</span>
+                </button>
+              </th>
+              <th class="px-2.5 py-3.5 text-center font-extrabold uppercase tracking-wider text-[11px] text-gold-400 min-w-[66px] bg-gold-500/5">
+                <button type="button" onclick="setSort('p1')" class="w-full flex flex-col items-center justify-center hover:text-gold-300 transition" title="Ordenar por 1º Lugar">
+                  <span>🥇 1º</span>
+                  <span id="sortIcon-p1" class="text-[10px] opacity-60">↕</span>
+                </button>
+              </th>
+              <th class="px-2.5 py-3.5 text-center font-extrabold uppercase tracking-wider text-[11px] text-slate-300 min-w-[66px]">
+                <button type="button" onclick="setSort('p2')" class="w-full flex flex-col items-center justify-center hover:text-white transition" title="Ordenar por 2º Lugar">
+                  <span>🥈 2º</span>
+                  <span id="sortIcon-p2" class="text-[10px] opacity-60">↕</span>
+                </button>
+              </th>
+              <th class="px-2.5 py-3.5 text-center font-extrabold uppercase tracking-wider text-[11px] text-slate-300 min-w-[66px]">
+                <button type="button" onclick="setSort('p3')" class="w-full flex flex-col items-center justify-center hover:text-white transition" title="Ordenar por 3º Lugar">
+                  <span>🥉 3º</span>
+                  <span id="sortIcon-p3" class="text-[10px] opacity-60">↕</span>
+                </button>
+              </th>
+              <th class="px-2.5 py-3.5 text-center font-extrabold uppercase tracking-wider text-[11px] text-slate-400 min-w-[66px]">
+                <button type="button" onclick="setSort('p4')" class="w-full flex flex-col items-center justify-center hover:text-slate-200 transition" title="Ordenar por 4º Lugar">
+                  <span>🏅 4º</span>
+                  <span id="sortIcon-p4" class="text-[10px] opacity-60">↕</span>
+                </button>
+              </th>
+              <th class="px-3 py-3.5 text-center font-extrabold uppercase tracking-wider text-[11px] text-slate-200 min-w-[82px] border-r border-slate-800 bg-slate-800/40">
+                <button type="button" onclick="setSort('total')" class="w-full flex flex-col items-center justify-center hover:text-white transition" title="Ordenar por Total de Pódios G4">
+                  <span>Total G4</span>
+                  <span id="sortIcon-total" class="text-[10px] opacity-60">↕</span>
+                </button>
+              </th>
+              <th data-col="ranking" class="px-3.5 py-3 text-left font-bold text-[11px] text-slate-200 min-w-[175px] border-r border-slate-800/70">
+                <div class="uppercase tracking-wider text-emerald-400 font-extrabold">Ranking da Seleção</div>
+                <div class="text-[10px] font-medium text-slate-400 mt-0.5">37 edições • 1º ao 4º</div>
+              </th>
+              <th data-col="super_campeao" class="px-3.5 py-3 text-left font-bold text-[11px] text-slate-200 min-w-[175px] border-r border-slate-800/70">
+                <div class="uppercase tracking-wider text-cyan-400 font-extrabold">Super Campeão das Estrelas</div>
+                <div class="text-[10px] font-medium text-slate-400 mt-0.5">16 edições • Apenas Campeão</div>
+              </th>
+              <th data-col="super_copa" class="px-3.5 py-3 text-left font-bold text-[11px] text-slate-200 min-w-[175px] border-r border-slate-800/70">
+                <div class="uppercase tracking-wider text-blue-400 font-extrabold">Super Copa das Estrelas</div>
+                <div class="text-[10px] font-medium text-slate-400 mt-0.5">5 edições • 1º ao 4º</div>
+              </th>
+              <th data-col="copa_estrelas" class="px-3.5 py-3 text-left font-bold text-[11px] text-slate-200 min-w-[175px] border-r border-slate-800/70">
+                <div class="uppercase tracking-wider text-amber-600 font-extrabold">Copa das Estrelas</div>
+                <div class="text-[10px] font-medium text-slate-400 mt-0.5">16 edições • 1º ao 4º</div>
+              </th>
+              <th data-col="copa_aspirantes" class="px-3.5 py-3 text-left font-bold text-[11px] text-slate-200 min-w-[175px] border-r border-slate-800/70">
+                <div class="uppercase tracking-wider text-purple-400 font-extrabold">Copa Aspirantes das Estrelas</div>
+                <div class="text-[10px] font-medium text-slate-400 mt-0.5">3 edições • 1º ao 4º</div>
+              </th>
+              <th data-col="grand_prix" class="px-3.5 py-3 text-left font-bold text-[11px] text-slate-200 min-w-[170px]">
+                <div class="uppercase tracking-wider text-teal-400 font-extrabold">Grand Prix da Seleção</div>
+                <div class="text-[10px] font-medium text-slate-400 mt-0.5">2 edições • 1º ao 4º / Rebaixados</div>
+              </th>
+            </tr>
+          </thead>
+          <tbody id="playersTableBody" class="divide-y divide-slate-800/80">
+            <!-- Populated via JS -->
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <!-- Player Cards View -->
+    <section id="cardsViewSection" class="hidden grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+      <!-- Populated via JS -->
+    </section>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden rounded-2xl bg-navy-900 border border-slate-800 p-12 text-center my-6">
+      <div class="text-4xl mb-3">🔍</div>
+      <h3 class="text-lg font-bold text-white">Nenhum jogador encontrado</h3>
+      <p class="text-sm text-slate-400 mt-1 max-w-md mx-auto">
         Não encontramos nenhum jogador correspondente aos filtros selecionados. Tente limpar a busca ou alterar o campeonato.
       </p>
-<button class="mt-4 inline-flex items-center gap-2 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-xs px-4 py-2.5 transition" onclick="resetAllFilters()" type="button">
+      <button type="button" onclick="resetAllFilters()"
+        class="mt-4 inline-flex items-center gap-2 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-xs px-4 py-2.5 transition">
         Limpar Todos os Filtros
       </button>
-</div>
-<!-- Footer Note -->
-<footer class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 px-1">
-<div>Clique em qualquer jogador para abrir a linha do tempo detalhada de títulos e pódios.</div>
-<div>Seleção BRA • Sala de Troféus Oficial (Novembro/2026)</div>
-</footer>
-</div>
-<!-- Player Detail Modal -->
-<div aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-navy-950/85 backdrop-blur-sm" id="playerModal" role="dialog">
-<div class="relative w-full max-w-3xl max-h-[90vh] flex flex-col rounded-2xl bg-navy-900 border border-slate-700/90 shadow-2xl overflow-hidden">
-<!-- Modal Header -->
-<div class="flex items-start justify-between gap-4 p-5 sm:p-6 bg-gradient-to-r from-navy-950 via-navy-900 to-navy-950 border-b border-slate-800">
-<div>
-<div class="inline-flex items-center px-2.5 py-0.5 rounded-md text-[11px] font-bold uppercase tracking-wider bg-slate-800 text-slate-300 mb-2" id="modalPlayerTag">
+    </div>
+
+    <!-- Footer Note -->
+    <footer class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 px-1">
+      <div>Clique em qualquer jogador para abrir a linha do tempo detalhada de títulos e pódios.</div>
+      <div>Seleção BRA • Sala de Troféus Oficial (Dezembro/2026)</div>
+    </footer>
+  </div>
+
+  <!-- Player Detail Modal -->
+  <div id="playerModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-navy-950/85 backdrop-blur-sm" role="dialog" aria-modal="true">
+    <div class="relative w-full max-w-3xl max-h-[90vh] flex flex-col rounded-2xl bg-navy-900 border border-slate-700/90 shadow-2xl overflow-hidden">
+      <!-- Modal Header -->
+      <div class="flex items-start justify-between gap-4 p-5 sm:p-6 bg-gradient-to-r from-navy-950 via-navy-900 to-navy-950 border-b border-slate-800">
+        <div>
+          <div id="modalPlayerTag" class="inline-flex items-center px-2.5 py-0.5 rounded-md text-[11px] font-bold uppercase tracking-wider bg-slate-800 text-slate-300 mb-2">
             CLÃ
           </div>
-<h2 class="text-xl sm:text-2xl font-black text-white tracking-tight" id="modalPlayerName">
+          <h2 id="modalPlayerName" class="text-xl sm:text-2xl font-black text-white tracking-tight">
             Nome do Jogador
           </h2>
-<p class="text-xs text-slate-400 mt-1" id="modalPlayerSubtitle">
+          <p id="modalPlayerSubtitle" class="text-xs text-slate-400 mt-1">
             Histórico completo de conquistas e aparições no G4
           </p>
-</div>
-<button aria-label="Fechar janela" class="rounded-xl p-2 bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white transition" id="closeModalBtn" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
-<path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
-</button>
-</div>
-<!-- Modal Podium Summary -->
-<div class="grid grid-cols-5 gap-2 p-4 sm:px-6 bg-navy-950/60 border-b border-slate-800/80" id="modalStatsRow">
-<!-- Populated via JS -->
-</div>
-<!-- Modal Body (Timeline by Championship) -->
-<div class="p-5 sm:p-6 overflow-y-auto space-y-4" id="modalBody">
-<!-- Populated via JS -->
-</div>
-</div>
-</div>
-<script defer="" src="historico.js?v=1"></script>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="Fechar janela"
+          class="rounded-xl p-2 bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Podium Summary -->
+      <div id="modalStatsRow" class="grid grid-cols-5 gap-2 p-4 sm:px-6 bg-navy-950/60 border-b border-slate-800/80">
+        <!-- Populated via JS -->
+      </div>
+
+      <!-- Modal Body (Timeline by Championship) -->
+      <div id="modalBody" class="p-5 sm:p-6 overflow-y-auto space-y-4">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Exact 55 players dataset from 'Painel_Jogadores' (including GP relegations, updated Dez/2026)
+    const PLAYERS_DATA = [
+      {"name": "AGGELOS®️ (EMP)", "p1": 1, "p2": 0, "p3": 0, "p4": 0, "total": 1, "comps": {"ranking": "🏆 Abr/2026", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "A$ (BRA)", "p1": 0, "p2": 0, "p3": 1, "p4": 0, "total": 1, "comps": {"ranking": "3º (Mar/2025)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "AND_MUNIZ (T4F)", "p1": 1, "p2": 3, "p3": 2, "p4": 0, "total": 6, "comps": {"ranking": "3º (Dez/2025)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "2º (Jan/2026)\n2º (Abr/2026)\n2º (Ago/2026)\n3º (Mar/2026)", "copa_aspirantes": "—", "grand_prix": "🏆 Dez/2026"}},
+      {"name": "[$N] BIILOKO (BRA)", "p1": 3, "p2": 3, "p3": 2, "p4": 4, "total": 12, "comps": {"ranking": "2º (Mai/2026)\n3º (Set/2026)\n4º (Jun/2026)\n4º (Jul/2026)\n4º (Ago/2026)", "super_campeao": "🏆 Jul/2026", "super_copa": "2º (Ago/2026)\n3º (Set/2026)\n4º (Out/2026)", "copa_estrelas": "🏆 Jul/2026\n🏆 Dez/2026\n2º (Mai/2026)", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "BLACK (SLF)", "p1": 0, "p2": 0, "p3": 0, "p4": 0, "total": 0, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "🔻 Rebaixado (Nov/2026)"}},
+      {"name": "BONEZ™ ⚡ (T4F)", "p1": 0, "p2": 0, "p3": 1, "p4": 0, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "3º (Dez/2026)", "grand_prix": "—"}},
+      {"name": "RS|BOSS PH™ (INF)", "p1": 0, "p2": 0, "p3": 0, "p4": 1, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "4º (Jul/2026)", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "BR|JOKER (BRA)", "p1": 0, "p2": 1, "p3": 0, "p4": 0, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "2º (Dez/2026)"}},
+      {"name": "SL | CAIOX (SLF)", "p1": 1, "p2": 1, "p3": 3, "p4": 1, "total": 6, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "4º (Dez/2026)", "copa_estrelas": "🏆 Set/2026\n3º (Ago/2026)\n3º (Out/2026)\n3º (Nov/2026)", "copa_aspirantes": "—", "grand_prix": "2º (Nov/2026)"}},
+      {"name": "D∆NILO ✨ (BRA)", "p1": 3, "p2": 0, "p3": 3, "p4": 3, "total": 9, "comps": {"ranking": "3º (Jan/2025)\n4º (Jun/2025)\n4º (Jul/2025)\n4º (Ago/2025)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "🏆 Abr/2026\n3º (Dez/2025)\n3º (Jan/2026)", "copa_aspirantes": "—", "grand_prix": "🏆 Nov/2026\n🏆 Dez/2026"}},
+      {"name": "DARK LINK (M.L)", "p1": 0, "p2": 0, "p3": 2, "p4": 0, "total": 2, "comps": {"ranking": "3º (Dez/2026)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "3º (Dez/2026)"}},
+      {"name": "ELTHON (SLF)", "p1": 1, "p2": 4, "p3": 5, "p4": 7, "total": 17, "comps": {"ranking": "🏆 Jan/2025\n2º (Dez/2024)\n2º (Jun/2025)\n3º (Abr/2024)\n3º (Mai/2025)\n4º (Dez/2023)\n4º (Jan/2024)\n4º (Set/2024)\n4º (Nov/2024)\n4º (Dez/2025)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "2º (Dez/2025)\n3º (Nov/2025)\n4º (Set/2025)\n4º (Fev/2026)", "copa_aspirantes": "3º (Out/2026)\n3º (Nov/2026)", "grand_prix": "2º (Dez/2026)"}},
+      {"name": "FLOKI (M.L)", "p1": 0, "p2": 0, "p3": 0, "p4": 1, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "4º (Nov/2026)"}},
+      {"name": "GEEZI (EMP)", "p1": 0, "p2": 0, "p3": 1, "p4": 0, "total": 1, "comps": {"ranking": "3º (Ago/2026)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "JOHNNY (BRA)", "p1": 0, "p2": 0, "p3": 0, "p4": 1, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "4º (Dez/2026)"}},
+      {"name": "J O N A S (INF)", "p1": 1, "p2": 0, "p3": 0, "p4": 2, "total": 3, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "🏆 Ago/2026\n4º (Out/2026)", "copa_aspirantes": "—", "grand_prix": "4º (Nov/2026)"}},
+      {"name": "BRZ KIFFEW (BRA)", "p1": 1, "p2": 1, "p3": 3, "p4": 1, "total": 6, "comps": {"ranking": "3º (Fev/2026)\n3º (Mar/2026)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "🏆 Fev/2026\n2º (Dez/2026)\n4º (Nov/2025)", "copa_aspirantes": "—", "grand_prix": "3º (Dez/2026)"}},
+      {"name": "KIKIN (AF)", "p1": 4, "p2": 2, "p3": 1, "p4": 1, "total": 8, "comps": {"ranking": "🏆 Abr/2024\n🏆 Mai/2024\n🏆 Jun/2024\n2º (Fev/2024)\n2º (Jul/2024)\n3º (Set/2024)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "🏆 Dez/2026", "grand_prix": "4º (Dez/2026)"}},
+      {"name": "KL∆UCK (BRA)", "p1": 0, "p2": 0, "p3": 6, "p4": 6, "total": 12, "comps": {"ranking": "3º (Ago/2024)\n3º (Nov/2024)\n3º (Abr/2025)\n3º (Jun/2025)\n4º (Jan/2025)\n4º (Out/2025)\n4º (Jan/2026)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "3º (Out/2025)\n3º (Jun/2026)\n4º (Dez/2025)\n4º (Jan/2026)\n4º (Ago/2026)", "copa_aspirantes": "—", "grand_prix": "🔻 Rebaixado (Dez/2026)"}},
+      {"name": "KLEBER (BRA)", "p1": 0, "p2": 1, "p3": 0, "p4": 0, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "2º (Nov/2026)"}},
+      {"name": "LEGOSHI ON (B4F)", "p1": 1, "p2": 1, "p3": 1, "p4": 0, "total": 3, "comps": {"ranking": "🏆 Mar/2024\n2º (Dez/2023)\n3º (Jan/2024)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "LENON (SLF)", "p1": 0, "p2": 0, "p3": 1, "p4": 0, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "3º (Dez/2026)"}},
+      {"name": "LEO™🍁 (SEL)", "p1": 5, "p2": 0, "p3": 0, "p4": 1, "total": 6, "comps": {"ranking": "4º (Mai/2026)", "super_campeao": "🏆 Mai/2026", "super_copa": "—", "copa_estrelas": "🏆 Mai/2026\n🏆 Nov/2026", "copa_aspirantes": "🏆 Out/2026", "grand_prix": "🏆 Dez/2026"}},
+      {"name": "LOTS OF AURA (BRA)", "p1": 0, "p2": 0, "p3": 0, "p4": 0, "total": 0, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "🔻 Rebaixado (Nov/2026)"}},
+      {"name": "LUKBAGART (BRA)", "p1": 1, "p2": 0, "p3": 0, "p4": 1, "total": 2, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "4º (Dez/2026)", "grand_prix": "🏆 Dez/2026"}},
+      {"name": "MATHEUS (BRA)", "p1": 1, "p2": 0, "p3": 1, "p4": 0, "total": 2, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "🏆 Nov/2026\n3º (Dez/2026)"}},
+      {"name": "MISTICO (BRA)", "p1": 0, "p2": 0, "p3": 0, "p4": 1, "total": 1, "comps": {"ranking": "4º (Mai/2024)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "爪ⲦꝚ🔥 (BRA)", "p1": 0, "p2": 6, "p3": 3, "p4": 5, "total": 14, "comps": {"ranking": "2º (Nov/2024)\n2º (Jan/2025)\n2º (Fev/2025)\n2º (Out/2025)\n3º (Nov/2025)\n3º (Jul/2026)\n4º (Set/2026)\n4º (Nov/2026)\n4º (Dez/2026)", "super_campeao": "—", "super_copa": "2º (Out/2026)\n2º (Dez/2026)\n4º (Ago/2026)\n4º (Set/2026)", "copa_estrelas": "3º (Jul/2026)", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "MURDOCK (SN)", "p1": 0, "p2": 0, "p3": 0, "p4": 0, "total": 0, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "🔻 Rebaixado (Nov/2026)"}},
+      {"name": "MUSASHI (BRA)", "p1": 0, "p2": 0, "p3": 0, "p4": 2, "total": 2, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "4º (Nov/2026)", "grand_prix": "4º (Dez/2026)"}},
+      {"name": "MUTTLEY (BRA)", "p1": 0, "p2": 0, "p3": 1, "p4": 0, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "3º (Nov/2026)"}},
+      {"name": "NO STRESS (BRA)", "p1": 0, "p2": 1, "p3": 0, "p4": 0, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "2º (Nov/2025)", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "OYASUMI (INF)", "p1": 6, "p2": 8, "p3": 3, "p4": 2, "total": 19, "comps": {"ranking": "🏆 Out/2026\n🏆 Dez/2026\n2º (Jun/2026)\n2º (Jul/2026)\n2º (Ago/2026)\n2º (Set/2026)\n2º (Nov/2026)", "super_campeao": "🏆 Mar/2026\n🏆 Jun/2026", "super_copa": "2º (Set/2026)\n2º (Nov/2026)\n3º (Ago/2026)\n3º (Out/2026)\n3º (Dez/2026)", "copa_estrelas": "🏆 Mar/2026\n🏆 Jun/2026\n4º (Abr/2026)", "copa_aspirantes": "—", "grand_prix": "2º (Dez/2026)\n4º (Nov/2026)"}},
+      {"name": "PAI TA ON (BRA)", "p1": 2, "p2": 2, "p3": 5, "p4": 4, "total": 13, "comps": {"ranking": "🏆 Mar/2025\n3º (Fev/2025)\n3º (Jul/2025)\n3º (Ago/2025)\n3º (Out/2025)\n4º (Dez/2024)\n4º (Fev/2026)\n4º (Mar/2026)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "🏆 Set/2025\n2º (Fev/2026)\n2º (Nov/2026)\n3º (Dez/2026)\n4º (Jun/2026)", "copa_aspirantes": "—", "grand_prix": "🔻 Rebaixado (Dez/2026)"}},
+      {"name": "P∆NT€R∆™ (INF)", "p1": 0, "p2": 1, "p3": 1, "p4": 0, "total": 2, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "2º (Dez/2026)\n3º (Nov/2026)"}},
+      {"name": "PAPADOPOLUS (M.L)", "p1": 0, "p2": 0, "p3": 0, "p4": 1, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "4º (Out/2026)", "grand_prix": "—"}},
+      {"name": "PEDRO ✟ (AF)", "p1": 2, "p2": 2, "p3": 0, "p4": 1, "total": 5, "comps": {"ranking": "2º (Nov/2025)\n4º (Set/2025)", "super_campeao": "🏆 Nov/2025", "super_copa": "—", "copa_estrelas": "🏆 Nov/2025\n2º (Out/2025)", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "💥🆁🅲💥(BRA)", "p1": 0, "p2": 0, "p3": 0, "p4": 1, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "4º (Nov/2026)\n🔻 Rebaixado (Dez/2026)"}},
+      {"name": "RAFINHA=) (T4F)", "p1": 0, "p2": 0, "p3": 1, "p4": 2, "total": 3, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "3º (Fev/2026)\n4º (Nov/2026)\n4º (Dez/2026)", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "RAPOSO HCR2 (INF)", "p1": 4, "p2": 5, "p3": 4, "p4": 2, "total": 15, "comps": {"ranking": "2º (Dez/2025)\n2º (Jan/2026)\n2º (Fev/2026)\n2º (Mar/2026)\n3º (Mai/2026)\n3º (Jun/2026)\n3º (Out/2026)\n4º (Abr/2026)", "super_campeao": "🏆 Dez/2025\n🏆 Out/2026", "super_copa": "—", "copa_estrelas": "🏆 Dez/2025\n🏆 Out/2026\n2º (Jun/2026)\n3º (Mai/2026)\n4º (Set/2026)", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "😡 R I C C K ®️ (AF)", "p1": 6, "p2": 7, "p3": 8, "p4": 2, "total": 23, "comps": {"ranking": "🏆 Dez/2023\n🏆 Jul/2024\n🏆 Abr/2025\n2º (Jan/2024)\n2º (Ago/2024)\n2º (Mai/2025)\n2º (Jul/2025)\n2º (Ago/2025)\n3º (Fev/2024)\n3º (Mar/2024)\n3º (Dez/2024)\n3º (Set/2025)\n3º (Jan/2026)\n3º (Abr/2026)\n4º (Mar/2025)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "🏆 Out/2025\n🏆 Jan/2026\n2º (Set/2025)\n2º (Mar/2026)\n3º (Abr/2026)", "copa_aspirantes": "🏆 Nov/2026", "grand_prix": "3º (Nov/2026)\n4º (Dez/2026)"}},
+      {"name": "ROCKER 🤘(M.L)", "p1": 0, "p2": 0, "p3": 0, "p4": 2, "total": 2, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "4º (Mar/2026)\n4º (Mai/2026)", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "RÓSSI (INF)", "p1": 2, "p2": 1, "p3": 0, "p4": 0, "total": 3, "comps": {"ranking": "🏆 Out/2024\n🏆 Mai/2025\n2º (Set/2024)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "🦅SN1PER (BRA)", "p1": 0, "p2": 1, "p3": 0, "p4": 0, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "2º (Nov/2026)", "grand_prix": "—"}},
+      {"name": "RS | STORM (BRA)", "p1": 0, "p2": 1, "p3": 0, "p4": 0, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "2º (Out/2026)", "grand_prix": "—"}},
+      {"name": "S△RTH®️ (T4F)", "p1": 0, "p2": 1, "p3": 1, "p4": 1, "total": 3, "comps": {"ranking": "4º (Out/2026)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "2º (Out/2026)\n3º (Set/2026)", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "SHADOWNINJA (B4F)", "p1": 1, "p2": 4, "p3": 1, "p4": 3, "total": 9, "comps": {"ranking": "🏆 Ago/2024\n2º (Out/2024)\n2º (Mar/2025)\n2º (Abr/2025)\n2º (Set/2025)\n3º (Mai/2024)\n4º (Jul/2024)\n4º (Nov/2025)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "4º (Out/2025)", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "uFROSTX (SEL)", "p1": 0, "p2": 2, "p3": 0, "p4": 0, "total": 2, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "2º (Set/2026)", "copa_aspirantes": "2º (Dez/2026)", "grand_prix": "🔻 Rebaixado (Nov/2026)"}},
+      {"name": "🔰 √π∆🔰®️ (BRA)", "p1": 0, "p2": 1, "p3": 0, "p4": 0, "total": 1, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "2º (Nov/2026)\n🔻 Rebaixado (Dez/2026)"}},
+      {"name": "√INI (BRA)", "p1": 35, "p2": 5, "p3": 3, "p4": 4, "total": 47, "comps": {"ranking": "🏆 Jan/2024\n🏆 Set/2024\n🏆 Nov/2024\n🏆 Dez/2024\n🏆 Fev/2025\n🏆 Jun/2025\n🏆 Jul/2025\n🏆 Ago/2025\n🏆 Set/2025\n🏆 Out/2025\n🏆 Nov/2025\n🏆 Dez/2025\n🏆 Jan/2026\n🏆 Fev/2026\n🏆 Mar/2026\n🏆 Mai/2026\n🏆 Jun/2026\n🏆 Jul/2026\n🏆 Ago/2026\n🏆 Set/2026\n🏆 Nov/2026\n2º (Mai/2024)\n2º (Abr/2026)\n2º (Out/2026)\n2º (Dez/2026)\n3º (Dez/2023)\n3º (Jun/2024)\n3º (Out/2024)\n4º (Fev/2024)\n4º (Mar/2024)\n4º (Abr/2024)\n4º (Abr/2025)", "super_campeao": "🏆 Set/2025\n🏆 Out/2025\n🏆 Jan/2026\n🏆 Fev/2026\n🏆 Abr/2026\n🏆 Ago/2026\n🏆 Set/2026\n🏆 Nov/2026\n🏆 Dez/2026", "super_copa": "🏆 Ago/2026\n🏆 Set/2026\n🏆 Out/2026\n🏆 Nov/2026\n🏆 Dez/2026", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "2º (Nov/2026)"}},
+      {"name": "VITTORIOGPYT (BRA)", "p1": 0, "p2": 2, "p3": 0, "p4": 1, "total": 3, "comps": {"ranking": "2º (Jun/2024)\n4º (Out/2024)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "2º (Jul/2026)", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "🆆🆁🅵🇧🇷 (BRA)", "p1": 0, "p2": 0, "p3": 1, "p4": 1, "total": 2, "comps": {"ranking": "4º (Mai/2025)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "3º (Nov/2026)"}},
+      {"name": "YETOX311 (M.L)", "p1": 1, "p2": 0, "p3": 1, "p4": 0, "total": 2, "comps": {"ranking": "3º (Nov/2026)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "🏆 Nov/2026"}},
+      {"name": "YSMARTS (BRA)", "p1": 1, "p2": 2, "p3": 1, "p4": 2, "total": 6, "comps": {"ranking": "🏆 Fev/2024\n2º (Mar/2024)\n2º (Abr/2024)\n3º (Jul/2024)\n4º (Jun/2024)\n4º (Ago/2024)", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "—", "copa_aspirantes": "—", "grand_prix": "—"}},
+      {"name": "ZOIDE (RBR)", "p1": 1, "p2": 0, "p3": 1, "p4": 0, "total": 2, "comps": {"ranking": "—", "super_campeao": "—", "super_copa": "—", "copa_estrelas": "3º (Set/2025)", "copa_aspirantes": "—", "grand_prix": "🏆 Nov/2026"}}
+    ].map((player, idx) => ({ ...player, originalIndex: idx }));
+
+    const COMPETITIONS = [
+      { key: 'ranking', label: 'Ranking da Seleção', editions: '37 edições', rule: '1º ao 4º', titleColor: 'text-emerald-400' },
+      { key: 'super_campeao', label: 'Super Campeão das Estrelas', editions: '16 edições', rule: 'Apenas Campeão', titleColor: 'text-cyan-400' },
+      { key: 'super_copa', label: 'Super Copa das Estrelas', editions: '5 edições', rule: '1º ao 4º', titleColor: 'text-blue-400' },
+      { key: 'copa_estrelas', label: 'Copa das Estrelas', editions: '16 edições', rule: '1º ao 4º', titleColor: 'text-amber-600' },
+      { key: 'copa_aspirantes', label: 'Copa Aspirantes das Estrelas', editions: '3 edições', rule: '1º ao 4º', titleColor: 'text-purple-400' },
+      { key: 'grand_prix', label: 'Grand Prix da Seleção', editions: '2 edições', rule: '1º ao 4º / Rebaixados', titleColor: 'text-teal-400' },
+    ];
+
+    // Application State
+    let state = {
+      search: '',
+      comp: 'all',
+      onlyChampions: false,
+      sortBy: 'p1',
+      viewMode: 'table', // 'table' | 'cards'
+      activeTag: null
+    };
+
+    // Helper: Extract clan tag from player name e.g. "(BRA)" -> "BRA"
+    function extractClanTag(name) {
+      const match = name.match(/\(([^)]+)\)/);
+      return match ? match[1].trim() : '';
+    }
+
+    // Helper: Escape HTML safely
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    // Helper: Render competition cell lines according to strict visual rule:
+    // - If cell contains 🏆: subtle translucent gold background + gold trophy badge on 1º lines
+    // - Lines with 2º, 3º, 4º inside the SAME cell keep neutral readable light/slate text (NEVER painted gold)
+    // - Cells with '—' stay discreet in muted slate/gray
+    function renderCompLines(rawText, compact = false) {
+      if (!rawText || rawText.trim() === '—') {
+        return `<span class="text-slate-600 font-medium select-none">—</span>`;
+      }
+
+      const lines = rawText.split('\n').map(l => l.trim()).filter(Boolean);
+      return `<div class="space-y-1">${lines.map(line => {
+        const isChampion = line.includes('🏆');
+        if (isChampion) {
+          const monthText = line.replace('🏆', '').trim();
+          return `
+            <div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-gold-500/20 border border-gold-400/40 text-gold-300 font-bold text-xs shadow-sm">
+              <span>🏆</span>
+              <span>${escapeHtml(monthText)}</span>
+            </div>
+          `;
+        } else if (line.includes('🔻') || line.includes('Rebaixado')) {
+          return `
+            <div class="text-xs text-slate-300 font-medium">
+              ${escapeHtml(line)}
+            </div>
+          `;
+        } else {
+          // 2º, 3º or 4º: explicitly neutral light text, never gold
+          const posMatch = line.match(/^([234]º)\s*(.*)$/);
+          if (posMatch) {
+            const pos = posMatch[1];
+            const rest = posMatch[2];
+            const posBadgeClass = pos === '2º'
+              ? 'bg-slate-700/80 text-slate-200 border-slate-600/70'
+              : pos === '3º'
+              ? 'bg-slate-800/90 text-slate-300 border-slate-700/70'
+              : 'bg-slate-800/60 text-slate-400 border-slate-700/50';
+            return `
+              <div class="flex items-center gap-1.5 text-xs text-slate-200 font-medium">
+                <span class="inline-block px-1.5 py-0.2 rounded border text-[11px] font-semibold ${posBadgeClass}">${escapeHtml(pos)}</span>
+                <span class="text-slate-300">${escapeHtml(rest)}</span>
+              </div>
+            `;
+          }
+          return `<div class="text-xs text-slate-200 font-medium">${escapeHtml(line)}</div>`;
+        }
+      }).join('')}</div>`;
+    }
+
+    // Filter and sort players based on state
+    function getFilteredPlayers() {
+      const searchNorm = state.search.trim().toLowerCase();
+
+      let filtered = PLAYERS_DATA.filter(player => {
+        // Search filter (name or clan tag)
+        if (searchNorm) {
+          const nameMatch = player.name.toLowerCase().includes(searchNorm);
+          if (!nameMatch) return false;
+        }
+
+        // Tag chip filter
+        if (state.activeTag) {
+          const tag = extractClanTag(player.name).toUpperCase();
+          if (tag !== state.activeTag.toUpperCase()) return false;
+        }
+
+        // Championship filter
+        if (state.comp !== 'all') {
+          const val = player.comps[state.comp];
+          if (!val || val.trim() === '—') return false;
+          if (state.onlyChampions && !val.includes('🏆')) return false;
+        } else {
+          // Only Champions toggle across all comps
+          if (state.onlyChampions && player.p1 <= 0) return false;
+        }
+
+        return true;
+      });
+
+      // Sorting
+      filtered.sort((a, b) => {
+        if (state.sortBy === 'default') {
+          return a.originalIndex - b.originalIndex;
+        }
+        if (state.sortBy === 'p1') {
+          return (b.p1 - a.p1) || (b.p2 - a.p2) || (b.p3 - a.p3) || (b.p4 - a.p4) || (a.originalIndex - b.originalIndex);
+        }
+        if (state.sortBy === 'total') {
+          return (b.total - a.total) || (b.p1 - a.p1) || (b.p2 - a.p2) || (a.originalIndex - b.originalIndex);
+        }
+        if (state.sortBy === 'p2') {
+          return (b.p2 - a.p2) || (b.p1 - a.p1) || (a.originalIndex - b.originalIndex);
+        }
+        if (state.sortBy === 'p3') {
+          return (b.p3 - a.p3) || (b.p1 - a.p1) || (a.originalIndex - b.originalIndex);
+        }
+        if (state.sortBy === 'p4') {
+          return (b.p4 - a.p4) || (b.p1 - a.p1) || (a.originalIndex - b.originalIndex);
+        }
+        return a.originalIndex - b.originalIndex;
+      });
+
+      return filtered;
+    }
+
+    // Update UI indicators for sorting, tags, and filter state
+    function syncControlsUI(filteredCount) {
+      // Results counter
+      const resultsEl = document.getElementById('resultsCount');
+      resultsEl.innerHTML = `Exibindo <strong class="text-white">${filteredCount}</strong> de ${PLAYERS_DATA.length} jogadores`;
+
+      // Show/hide clear search button
+      const clearSearchBtn = document.getElementById('clearSearchBtn');
+      if (state.search.trim().length > 0) {
+        clearSearchBtn.classList.remove('hidden');
+      } else {
+        clearSearchBtn.classList.add('hidden');
+      }
+
+      // Show/hide reset filters button
+      const isDirty = state.search.trim() !== '' || state.comp !== 'all' || state.onlyChampions || state.sortBy !== 'default' || state.activeTag !== null;
+      const resetBtn = document.getElementById('resetFiltersBtn');
+      if (isDirty) {
+        resetBtn.classList.remove('hidden');
+      } else {
+        resetBtn.classList.add('hidden');
+      }
+
+      // Update sort icons in table header
+      ['default', 'p1', 'p2', 'p3', 'p4', 'total'].forEach(key => {
+        const icon = document.getElementById(`sortIcon-${key}`);
+        if (!icon) return;
+        if (state.sortBy === key) {
+          icon.textContent = key === 'default' ? 'A-Z' : '▼';
+          icon.classList.remove('opacity-60');
+          icon.classList.add('text-gold-400', 'font-black');
+        } else {
+          icon.textContent = '↕';
+          icon.classList.add('opacity-60');
+          icon.classList.remove('text-gold-400', 'font-black');
+        }
+      });
+
+      // Sync sortSelect dropdown
+      document.getElementById('sortSelect').value = state.sortBy;
+      const compSelectEl = document.getElementById('compFilter');
+      compSelectEl.value = state.comp;
+      const activeCompObj = COMPETITIONS.find(c => c.key === state.comp);
+      compSelectEl.className = `w-full rounded-xl bg-navy-950 border border-slate-700/80 px-3.5 py-2.5 text-sm font-semibold focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition ${activeCompObj ? activeCompObj.titleColor : 'text-slate-100'}`;
+
+      // Sync tag chips
+      document.querySelectorAll('.tag-chip').forEach(btn => {
+        const tag = btn.getAttribute('data-tag');
+        if (state.activeTag === tag) {
+          btn.classList.remove('bg-navy-950', 'text-slate-300', 'border-slate-800');
+          btn.classList.add('bg-gold-500', 'text-navy-950', 'border-gold-400');
+        } else {
+          btn.classList.add('bg-navy-950', 'text-slate-300', 'border-slate-800');
+          btn.classList.remove('bg-gold-500', 'text-navy-950', 'border-gold-400');
+        }
+      });
+
+      // Sync top championship stat cards highlight
+      document.querySelectorAll('.comp-stat-card').forEach(card => {
+        const key = card.getAttribute('data-comp-card');
+        if (state.comp === key) {
+          card.classList.remove('border-slate-800', 'bg-navy-950/70');
+          card.classList.add('border-gold-400', 'bg-navy-800', 'ring-1', 'ring-gold-400/40');
+        } else {
+          card.classList.add('border-slate-800', 'bg-navy-950/70');
+          card.classList.remove('border-gold-400', 'bg-navy-800', 'ring-1', 'ring-gold-400/40');
+        }
+      });
+
+      // Sync Champions vs All G4 toggle
+      const allBtn = document.getElementById('filterAllG4Btn');
+      const champBtn = document.getElementById('filterChampionsBtn');
+      if (state.onlyChampions) {
+        champBtn.classList.add('bg-gold-500', 'text-navy-950');
+        champBtn.classList.remove('text-slate-400', 'hover:text-gold-300');
+        allBtn.classList.remove('bg-slate-800', 'text-white');
+        allBtn.classList.add('text-slate-400', 'hover:text-white');
+      } else {
+        allBtn.classList.add('bg-slate-800', 'text-white');
+        allBtn.classList.remove('text-slate-400', 'hover:text-white');
+        champBtn.classList.remove('bg-gold-500', 'text-navy-950');
+        champBtn.classList.add('text-slate-400', 'hover:text-gold-300');
+      }
+
+      // Highlight selected column in table header
+      document.querySelectorAll('th[data-col]').forEach(th => {
+        const col = th.getAttribute('data-col');
+        if (state.comp !== 'all' && state.comp === col) {
+          th.classList.add('bg-gold-500/10');
+        } else {
+          th.classList.remove('bg-gold-500/10');
+        }
+      });
+    }
+
+    // Main Render Function
+    function render() {
+      const players = getFilteredPlayers();
+      syncControlsUI(players.length);
+
+      const tableSection = document.getElementById('tableViewSection');
+      const cardsSection = document.getElementById('cardsViewSection');
+      const emptyState = document.getElementById('emptyState');
+
+      if (players.length === 0) {
+        tableSection.classList.add('hidden');
+        cardsSection.classList.add('hidden');
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+
+      if (state.viewMode === 'table') {
+        tableSection.classList.remove('hidden');
+        cardsSection.classList.add('hidden');
+        renderTable(players);
+      } else {
+        tableSection.classList.add('hidden');
+        cardsSection.classList.remove('hidden');
+        renderCards(players);
+      }
+    }
+
+    // Render Matrix Table Rows
+    function renderTable(players) {
+      const tbody = document.getElementById('playersTableBody');
+      tbody.innerHTML = players.map((player, idx) => {
+        const tag = extractClanTag(player.name);
+        const isChamp = player.p1 > 0;
+
+        // Build each of the competition cells
+        const compCells = COMPETITIONS.map(c => {
+          const val = player.comps[c.key];
+          const hasTrophy = val && val.includes('🏆');
+          const isSelectedCol = state.comp !== 'all' && state.comp === c.key;
+
+          // Rule: Cells containing '🏆' get subtle translucent gold background
+          const cellBg = hasTrophy
+            ? 'bg-gold-500/[0.08]'
+            : isSelectedCol
+            ? 'bg-slate-800/40'
+            : '';
+
+          return `
+            <td class="px-3.5 py-3 align-top border-r last:border-r-0 border-slate-800/70 ${cellBg}">
+              ${renderCompLines(val)}
+            </td>
+          `;
+        }).join('');
+
+        return `
+          <tr onclick="openPlayerModal(${player.originalIndex})"
+            class="group cursor-pointer hover:bg-navy-800/75 transition-colors">
+            <!-- Sticky Player Name Column -->
+            <td class="sticky left-0 z-10 bg-navy-900 group-hover:bg-navy-800 px-4 py-3 align-top border-r border-slate-800 transition-colors">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <div class="font-bold text-slate-100 group-hover:text-gold-300 transition-colors flex items-center gap-1.5">
+                    <span>${escapeHtml(player.name)}</span>
+                  </div>
+                  <div class="mt-1 flex items-center gap-1.5">
+                    ${tag ? `<span class="inline-block px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 text-[10px] font-bold tracking-wider">${escapeHtml(tag)}</span>` : ''}
+                    ${isChamp ? `<span class="inline-block px-1.5 py-0.5 rounded bg-gold-500/15 text-gold-400 text-[10px] font-bold">Campeão</span>` : `<span class="text-[10px] text-slate-500">Top 4</span>`}
+                  </div>
+                </div>
+                <span class="opacity-0 group-hover:opacity-100 text-slate-400 text-xs mt-0.5 transition-opacity" title="Ver detalhes">↗</span>
+              </div>
+            </td>
+
+            <!-- 1º Lugar -->
+            <td class="px-2.5 py-3 text-center align-top bg-gold-500/[0.04]">
+              <span class="inline-flex items-center justify-center min-w-[28px] h-7 px-1.5 rounded-lg font-extrabold text-xs ${player.p1 > 0 ? 'bg-gold-500/20 text-gold-300 border border-gold-400/40' : 'text-slate-600'}">
+                ${player.p1}
+              </span>
+            </td>
+
+            <!-- 2º Lugar -->
+            <td class="px-2.5 py-3 text-center align-top">
+              <span class="inline-flex items-center justify-center min-w-[28px] h-7 px-1.5 rounded-lg font-bold text-xs ${player.p2 > 0 ? 'bg-slate-700/70 text-slate-200 border border-slate-600/60' : 'text-slate-600'}">
+                ${player.p2}
+              </span>
+            </td>
+
+            <!-- 3º Lugar -->
+            <td class="px-2.5 py-3 text-center align-top">
+              <span class="inline-flex items-center justify-center min-w-[28px] h-7 px-1.5 rounded-lg font-bold text-xs ${player.p3 > 0 ? 'bg-slate-800/90 text-slate-200 border border-slate-700/70' : 'text-slate-600'}">
+                ${player.p3}
+              </span>
+            </td>
+
+            <!-- 4º Lugar -->
+            <td class="px-2.5 py-3 text-center align-top">
+              <span class="inline-flex items-center justify-center min-w-[28px] h-7 px-1.5 rounded-lg font-bold text-xs ${player.p4 > 0 ? 'bg-slate-800/90 text-slate-300 border border-slate-700/70' : 'text-slate-600'}">
+                ${player.p4}
+              </span>
+            </td>
+
+            <!-- Total G4 -->
+            <td class="px-3 py-3 text-center align-top border-r border-slate-800 bg-slate-800/25">
+              <span class="inline-flex items-center justify-center min-w-[32px] h-7 px-2 rounded-lg font-black text-xs bg-slate-800 text-slate-100 border border-slate-600/70">
+                ${player.total}
+              </span>
+            </td>
+
+            <!-- 6 Competition Columns -->
+            ${compCells}
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // Render Player Cards Grid
+    function renderCards(players) {
+      const container = document.getElementById('cardsViewSection');
+      container.innerHTML = players.map(player => {
+        const tag = extractClanTag(player.name);
+        const isChamp = player.p1 > 0;
+
+        // Only show competitions where player has records (or selected filter)
+        const activeComps = COMPETITIONS.filter(c => {
+          const val = player.comps[c.key];
+          return val && val.trim() !== '—';
+        });
+
+        return `
+          <article onclick="openPlayerModal(${player.originalIndex})"
+            class="group cursor-pointer flex flex-col justify-between rounded-2xl bg-navy-900 hover:bg-navy-850 border ${isChamp ? 'border-gold-500/30 hover:border-gold-400/60' : 'border-slate-800 hover:border-slate-700'} p-5 shadow-lg transition-all">
+            <div>
+              <!-- Card Header -->
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <div class="flex items-center gap-2">
+                    ${tag ? `<span class="px-2 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[10px] font-extrabold tracking-wider">${escapeHtml(tag)}</span>` : ''}
+                    ${isChamp ? `<span class="px-2 py-0.5 rounded-md bg-gold-500/15 text-gold-400 border border-gold-500/30 text-[10px] font-bold">🏆 Campeão</span>` : `<span class="px-2 py-0.5 rounded-md bg-slate-800/60 text-slate-400 text-[10px] font-semibold">Pódio G4</span>`}
+                  </div>
+                  <h3 class="text-base sm:text-lg font-extrabold text-white group-hover:text-gold-300 transition-colors mt-1.5">
+                    ${escapeHtml(player.name)}
+                  </h3>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Total G4</div>
+                  <div class="text-xl font-black text-white">${player.total}</div>
+                </div>
+              </div>
+
+              <!-- Podium Mini Counters -->
+              <div class="grid grid-cols-4 gap-2 my-4 p-2.5 rounded-xl bg-navy-950/80 border border-slate-800/80">
+                <div class="text-center">
+                  <div class="text-[11px] font-bold text-gold-400">🥇 1º</div>
+                  <div class="text-sm font-black ${player.p1 > 0 ? 'text-gold-300' : 'text-slate-600'}">${player.p1}</div>
+                </div>
+                <div class="text-center border-l border-slate-800">
+                  <div class="text-[11px] font-bold text-slate-300">🥈 2º</div>
+                  <div class="text-sm font-extrabold ${player.p2 > 0 ? 'text-slate-200' : 'text-slate-600'}">${player.p2}</div>
+                </div>
+                <div class="text-center border-l border-slate-800">
+                  <div class="text-[11px] font-bold text-slate-300">🥉 3º</div>
+                  <div class="text-sm font-extrabold ${player.p3 > 0 ? 'text-slate-200' : 'text-slate-600'}">${player.p3}</div>
+                </div>
+                <div class="text-center border-l border-slate-800">
+                  <div class="text-[11px] font-bold text-slate-400">🏅 4º</div>
+                  <div class="text-sm font-extrabold ${player.p4 > 0 ? 'text-slate-300' : 'text-slate-600'}">${player.p4}</div>
+                </div>
+              </div>
+
+              <!-- Active Competitions Breakdown -->
+              <div class="space-y-2.5">
+                ${activeComps.map(c => {
+                  const val = player.comps[c.key];
+                  const hasTrophy = val.includes('🏆');
+                  return `
+                    <div class="rounded-xl p-3 border ${hasTrophy ? 'bg-gold-500/[0.08] border-gold-500/30' : 'bg-navy-950/60 border-slate-800/80'}">
+                      <div class="text-[11px] font-extrabold uppercase tracking-wide ${c.titleColor} mb-1.5">
+                        ${escapeHtml(c.label)}
+                      </div>
+                      ${renderCompLines(val)}
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-slate-800/70 flex items-center justify-between text-[11px] text-slate-400 group-hover:text-slate-200">
+              <span>${activeComps.length} ${activeComps.length === 1 ? 'competição pontuada' : 'competições pontuadas'}</span>
+              <span class="font-semibold text-gold-400">Ver linha do tempo →</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Open Player Detail Modal
+    function openPlayerModal(originalIndex) {
+      const player = PLAYERS_DATA[originalIndex];
+      if (!player) return;
+
+      const tag = extractClanTag(player.name);
+      document.getElementById('modalPlayerTag').textContent = tag ? `CLÃ / TAG: ${tag}` : 'SELEÇÃO BRA';
+      document.getElementById('modalPlayerName').textContent = player.name;
+      document.getElementById('modalPlayerSubtitle').textContent =
+        `${player.p1} ${player.p1 === 1 ? 'título conquistado' : 'títulos conquistados'} • ${player.total} ${player.total === 1 ? 'aparição no Top 4' : 'aparições no Top 4'} até Dezembro/2026`;
+
+      // Summary Row
+      document.getElementById('modalStatsRow').innerHTML = `
+        <div class="rounded-xl bg-gold-500/10 border border-gold-500/30 p-2.5 text-center">
+          <div class="text-[11px] font-bold text-gold-400">🥇 1º Lugar</div>
+          <div class="text-lg sm:text-xl font-black text-gold-300 mt-0.5">${player.p1}</div>
+        </div>
+        <div class="rounded-xl bg-slate-800/70 border border-slate-700/70 p-2.5 text-center">
+          <div class="text-[11px] font-bold text-slate-300">🥈 2º Lugar</div>
+          <div class="text-lg sm:text-xl font-black text-white mt-0.5">${player.p2}</div>
+        </div>
+        <div class="rounded-xl bg-slate-800/70 border border-slate-700/70 p-2.5 text-center">
+          <div class="text-[11px] font-bold text-slate-300">🥉 3º Lugar</div>
+          <div class="text-lg sm:text-xl font-black text-white mt-0.5">${player.p3}</div>
+        </div>
+        <div class="rounded-xl bg-slate-900 border border-slate-800 p-2.5 text-center">
+          <div class="text-[11px] font-bold text-slate-400">🏅 4º Lugar</div>
+          <div class="text-lg sm:text-xl font-black text-slate-300 mt-0.5">${player.p4}</div>
+        </div>
+        <div class="rounded-xl bg-slate-800/80 border border-slate-600/70 p-2.5 text-center">
+          <div class="text-[11px] font-bold text-slate-300">Total G4</div>
+          <div class="text-lg sm:text-xl font-black text-white mt-0.5">${player.total}</div>
+        </div>
+      `;
+      // Body: All competitions organized clearly
+      document.getElementById('modalBody').innerHTML = COMPETITIONS.map(c => {
+        const val = player.comps[c.key];
+        const isEmpty = !val || val.trim() === '—';
+        const hasTrophy = !isEmpty && val.includes('🏆');
+        const count = isEmpty ? 0 : val.split('\n').filter(Boolean).length;
+
+        return `
+          <div class="rounded-xl p-4 border ${hasTrophy ? 'bg-gold-500/[0.08] border-gold-500/35' : isEmpty ? 'bg-navy-950/40 border-slate-800/60 opacity-70' : 'bg-navy-950/80 border-slate-800'}">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <div>
+                <h4 class="text-sm font-extrabold uppercase tracking-wide ${c.titleColor}">${escapeHtml(c.label)}</h4>
+                <span class="text-[11px] text-slate-400">${escapeHtml(c.editions)} • Critério: ${escapeHtml(c.rule)}</span>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg text-xs font-bold ${count > 0 ? 'bg-slate-800 text-slate-200' : 'bg-slate-900 text-slate-500'}">
+                ${count} ${count === 1 ? 'registro' : 'registros'}
+              </span>
+            </div>
+            <div>
+              ${isEmpty ? '<span class="text-xs text-slate-500 italic">Sem pódios registrados nesta competição.</span>' : renderCompLines(val)}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const modal = document.getElementById('playerModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePlayerModal() {
+      const modal = document.getElementById('playerModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // State Mutators
+    function setSort(sortKey) {
+      state.sortBy = sortKey;
+      render();
+    }
+
+    function quickFilterComp(compKey) {
+      state.comp = (state.comp === compKey) ? 'all' : compKey;
+      render();
+    }
+
+    function resetAllFilters() {
+      state.search = '';
+      state.comp = 'all';
+      state.onlyChampions = false;
+      state.sortBy = 'p1';
+      state.activeTag = null;
+      document.getElementById('searchInput').value = '';
+      render();
+    }
+
+    // Event Listeners Setup
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('searchInput');
+      const clearSearchBtn = document.getElementById('clearSearchBtn');
+      const compFilter = document.getElementById('compFilter');
+      const sortSelect = document.getElementById('sortSelect');
+      const viewTableBtn = document.getElementById('viewTableBtn');
+      const viewCardsBtn = document.getElementById('viewCardsBtn');
+      const filterAllG4Btn = document.getElementById('filterAllG4Btn');
+      const filterChampionsBtn = document.getElementById('filterChampionsBtn');
+      const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+      const playerModal = document.getElementById('playerModal');
+
+      searchInput.addEventListener('input', (e) => {
+        state.search = e.target.value;
+        render();
+      });
+
+      clearSearchBtn.addEventListener('click', () => {
+        state.search = '';
+        searchInput.value = '';
+        searchInput.focus();
+        render();
+      });
+
+      compFilter.addEventListener('change', (e) => {
+        state.comp = e.target.value;
+        render();
+      });
+
+      sortSelect.addEventListener('change', (e) => {
+        state.sortBy = e.target.value;
+        render();
+      });
+
+      viewTableBtn.addEventListener('click', () => {
+        state.viewMode = 'table';
+        viewTableBtn.classList.add('bg-gold-500', 'text-navy-950', 'shadow');
+        viewTableBtn.classList.remove('text-slate-400', 'hover:text-white');
+        viewCardsBtn.classList.remove('bg-gold-500', 'text-navy-950', 'shadow');
+        viewCardsBtn.classList.add('text-slate-400', 'hover:text-white');
+        render();
+      });
+
+      viewCardsBtn.addEventListener('click', () => {
+        state.viewMode = 'cards';
+        viewCardsBtn.classList.add('bg-gold-500', 'text-navy-950', 'shadow');
+        viewCardsBtn.classList.remove('text-slate-400', 'hover:text-white');
+        viewTableBtn.classList.remove('bg-gold-500', 'text-navy-950', 'shadow');
+        viewTableBtn.classList.add('text-slate-400', 'hover:text-white');
+        render();
+      });
+
+      filterAllG4Btn.addEventListener('click', () => {
+        state.onlyChampions = false;
+        render();
+      });
+
+      filterChampionsBtn.addEventListener('click', () => {
+        state.onlyChampions = true;
+        render();
+      });
+
+      document.querySelectorAll('.tag-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const tag = btn.getAttribute('data-tag');
+          state.activeTag = (state.activeTag === tag) ? null : tag;
+          render();
+        });
+      });
+
+      resetFiltersBtn.addEventListener('click', resetAllFilters);
+      closeModalBtn.addEventListener('click', closePlayerModal);
+
+      playerModal.addEventListener('click', (e) => {
+        if (e.target === playerModal) {
+          closePlayerModal();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !playerModal.classList.contains('hidden')) {
+          closePlayerModal();
+        }
+      });
+
+      // Initial render
+      render();
+    });
+  </script>
 </body>
 </html>
