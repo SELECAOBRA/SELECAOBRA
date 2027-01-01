@@ -11,7 +11,7 @@
       "tracks": [
         {"id":"track-1","name":"Pista 1","type":"time","unit":"s","a":12.85641, "b":-951.37400, "c":18600.41892},
         {"id":"track-2","name":"Pista 2","type":"time","unit":"s","a":9.69526, "b":-969.52608, "c":25238.15205},
-        {"id":"track-3","name":"Pista 3","type":"time","unit":"s","a":8.74994, "b":-874.99410, "c":22874.85261
+        {"id":"track-3","name":"Pista 3","type":"time","unit":"s","a":8.74994, "b":-874.99410, "c":22874.85261},
         {"id":"track-4","name":"Pista 4","type":"distance","unit":"m","a":0.03584, "b":0.00000, "c":1000.00000}
       ]
     },
